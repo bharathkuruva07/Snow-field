@@ -1,0 +1,487 @@
+{
+  "crawledAt": "2026-12-15T17:07:59.352Z",
+  "targetUrl": "https://snowfield-ae7a2.web.app/",
+  "consoleErrors": [],
+  "failedRequests": [],
+  "internalUrlsFound": [],
+  "desktop": {
+    "url": "https://snowfield-ae7a2.web.app/",
+    "title": "Snow Field",
+    "metas": [
+      {
+        "name": "viewport",
+        "content": "width=device-width,initial-scale=1,maximum-scale=1"
+      },
+      {
+        "name": "theme-color",
+        "content": "#000000"
+      },
+      {
+        "name": "description",
+        "content": "Web site created using create-react-app"
+      }
+    ],
+    "headings": [
+      {
+        "tag": "H5",
+        "text": "FAMILY PIZZA"
+      },
+      {
+        "tag": "H5",
+        "text": "SPECIAL PIZZA"
+      },
+      {
+        "tag": "H5",
+        "text": "PIZZA"
+      },
+      {
+        "tag": "H5",
+        "text": "ICE CREAMS"
+      },
+      {
+        "tag": "H5",
+        "text": "MILK & THICK SHAKES"
+      },
+      {
+        "tag": "H5",
+        "text": "HOT DOGS & QUICK BITES"
+      },
+      {
+        "tag": "H5",
+        "text": "BURGER'S & FRENCH FRIES"
+      },
+      {
+        "tag": "H5",
+        "text": "FRANKIES & SANDWITCH"
+      },
+      {
+        "tag": "H5",
+        "text": "TACO'S & LAVA CAKES'S"
+      },
+      {
+        "tag": "H5",
+        "text": "MOJITO'S & SODA'S"
+      },
+      {
+        "tag": "H5",
+        "text": "EGG ITEMS & MOMO'S"
+      }
+    ],
+    "fullText": "SNOW FIELD\n\n\n\n\nPrevious\nNext\n\n\nFAMILY PIZZA\nDetails\nSPECIAL PIZZA\nDetails\nPIZZA\nDetails\nICE CREAMS\nDetails\nMILK & THICK SHAKES\nDetails\nHOT DOGS & QUICK BITES\nDetails\nBURGER'S & FRENCH FRIES\nDetails\nFRANKIES & SANDWITCH\nDetails\nTACO'S & LAVA CAKES'S\nDetails\nMOJITO'S & SODA'S\nDetails\nEGG ITEMS & MOMO'S\nDetails",
+    "links": [
+      {
+        "text": "Previous",
+        "href": "https://snowfield-ae7a2.web.app/#",
+        "rawHref": "#"
+      },
+      {
+        "text": "Next",
+        "href": "https://snowfield-ae7a2.web.app/#",
+        "rawHref": "#"
+      }
+    ],
+    "buttons": [
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "Slide 1",
+        "className": ""
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "Slide 2",
+        "className": "active"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "Slide 3",
+        "className": ""
+      },
+      {
+        "tag": "A",
+        "role": "button",
+        "text": "Previous",
+        "className": "carousel-control-prev"
+      },
+      {
+        "tag": "A",
+        "role": "button",
+        "text": "Next",
+        "className": "carousel-control-next"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "Details",
+        "className": "main-btn"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "Details",
+        "className": "main-btn"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "Details",
+        "className": "main-btn"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "Details",
+        "className": "main-btn"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "Details",
+        "className": "main-btn"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "Details",
+        "className": "main-btn"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "Details",
+        "className": "main-btn"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "Details",
+        "className": "main-btn"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "Details",
+        "className": "main-btn"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "Details",
+        "className": "main-btn"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "Details",
+        "className": "main-btn"
+      }
+    ],
+    "images": [
+      {
+        "src": "https://snowfield-ae7a2.web.app/static/media/logo.c6ef0211fc847acc10cd.png",
+        "alt": "Logo",
+        "naturalWidth": 534,
+        "naturalHeight": 467,
+        "rect": {
+          "x": 30,
+          "y": 0,
+          "width": 102.90625,
+          "height": 90,
+          "top": 0,
+          "right": 132.90625,
+          "bottom": 90,
+          "left": 30
+        }
+      },
+      {
+        "src": "https://snowfield-ae7a2.web.app/static/media/wel.0f376159539b4e577eac.jpg",
+        "alt": "First slide",
+        "naturalWidth": 1034,
+        "naturalHeight": 577,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "src": "https://snowfield-ae7a2.web.app/static/media/ame.3c0b19963a4f0ed0ed93.jpg",
+        "alt": "Second slide",
+        "naturalWidth": 1037,
+        "naturalHeight": 577,
+        "rect": {
+          "x": 0,
+          "y": 90,
+          "width": 1440,
+          "height": 270,
+          "top": 90,
+          "right": 1440,
+          "bottom": 360,
+          "left": 0
+        }
+      },
+      {
+        "src": "https://snowfield-ae7a2.web.app/static/media/lav.7d4c2459ff5cc7ec9d37.jpg",
+        "alt": "Third slide",
+        "naturalWidth": 1038,
+        "naturalHeight": 577,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "src": "https://snowfield-ae7a2.web.app/static/media/md9.24a9a6b0e4feec81fd18.jpg",
+        "alt": "FAMILY PIZZA",
+        "naturalWidth": 736,
+        "naturalHeight": 778,
+        "rect": {
+          "x": 352,
+          "y": 404,
+          "width": 736,
+          "height": 778,
+          "top": 404,
+          "right": 1088,
+          "bottom": 1182,
+          "left": 352
+        }
+      },
+      {
+        "src": "https://snowfield-ae7a2.web.app/static/media/md10.3d3c60211fc4dd9441c5.jpg",
+        "alt": "SPECIAL PIZZA",
+        "naturalWidth": 736,
+        "naturalHeight": 736,
+        "rect": {
+          "x": 352,
+          "y": 1317,
+          "width": 736,
+          "height": 736,
+          "top": 1317,
+          "right": 1088,
+          "bottom": 2053,
+          "left": 352
+        }
+      },
+      {
+        "src": "https://snowfield-ae7a2.web.app/static/media/md1.bba83276d79b5bf283a3.jpg",
+        "alt": "PIZZA",
+        "naturalWidth": 736,
+        "naturalHeight": 736,
+        "rect": {
+          "x": 352,
+          "y": 2188,
+          "width": 736,
+          "height": 736,
+          "top": 2188,
+          "right": 1088,
+          "bottom": 2924,
+          "left": 352
+        }
+      },
+      {
+        "src": "https://snowfield-ae7a2.web.app/static/media/md2.f1e381420a85fcf1bea7.jpg",
+        "alt": "ICE CREAMS",
+        "naturalWidth": 736,
+        "naturalHeight": 736,
+        "rect": {
+          "x": 352,
+          "y": 3059,
+          "width": 736,
+          "height": 736,
+          "top": 3059,
+          "right": 1088,
+          "bottom": 3795,
+          "left": 352
+        }
+      },
+      {
+        "src": "https://snowfield-ae7a2.web.app/static/media/md3.ce7c141edec0f5986d6a.jpg",
+        "alt": "MILK & THICK SHAKES",
+        "naturalWidth": 736,
+        "naturalHeight": 736,
+        "rect": {
+          "x": 352,
+          "y": 3930,
+          "width": 736,
+          "height": 736,
+          "top": 3930,
+          "right": 1088,
+          "bottom": 4666,
+          "left": 352
+        }
+      },
+      {
+        "src": "https://snowfield-ae7a2.web.app/static/media/md4.90bffc0c0b230968877a.png",
+        "alt": "HOT DOGS & QUICK BITES",
+        "naturalWidth": 1024,
+        "naturalHeight": 1024,
+        "rect": {
+          "x": 208,
+          "y": 4801,
+          "width": 1024,
+          "height": 1024,
+          "top": 4801,
+          "right": 1232,
+          "bottom": 5825,
+          "left": 208
+        }
+      },
+      {
+        "src": "https://snowfield-ae7a2.web.app/static/media/md5.c7331fc4bcd8d9c700ef.jpg",
+        "alt": "BURGER'S & FRENCH FRIES",
+        "naturalWidth": 700,
+        "naturalHeight": 700,
+        "rect": {
+          "x": 370,
+          "y": 5960,
+          "width": 700,
+          "height": 700,
+          "top": 5960,
+          "right": 1070,
+          "bottom": 6660,
+          "left": 370
+        }
+      },
+      {
+        "src": "https://snowfield-ae7a2.web.app/static/media/md6.121e03c9d168e345d7e5.png",
+        "alt": "FRANKIES & SANDWITCH",
+        "naturalWidth": 1024,
+        "naturalHeight": 1024,
+        "rect": {
+          "x": 208,
+          "y": 6795,
+          "width": 1024,
+          "height": 1024,
+          "top": 6795,
+          "right": 1232,
+          "bottom": 7819,
+          "left": 208
+        }
+      },
+      {
+        "src": "https://snowfield-ae7a2.web.app/static/media/md7.3ff850aecba2f22ddc5c.png",
+        "alt": "TACO'S & LAVA CAKES'S",
+        "naturalWidth": 1024,
+        "naturalHeight": 1024,
+        "rect": {
+          "x": 208,
+          "y": 7954,
+          "width": 1024,
+          "height": 1024,
+          "top": 7954,
+          "right": 1232,
+          "bottom": 8978,
+          "left": 208
+        }
+      },
+      {
+        "src": "https://snowfield-ae7a2.web.app/static/media/md8.c2386f16c95bad5b66f0.jpg",
+        "alt": "MOJITO'S & SODA'S",
+        "naturalWidth": 736,
+        "naturalHeight": 736,
+        "rect": {
+          "x": 352,
+          "y": 9113,
+          "width": 736,
+          "height": 736,
+          "top": 9113,
+          "right": 1088,
+          "bottom": 9849,
+          "left": 352
+        }
+      },
+      {
+        "src": "https://snowfield-ae7a2.web.app/static/media/md11.13b8f3f5fd877b01c77e.jpg",
+        "alt": "EGG ITEMS & MOMO'S",
+        "naturalWidth": 736,
+        "naturalHeight": 736,
+        "rect": {
+          "x": 352,
+          "y": 9984,
+          "width": 736,
+          "height": 736,
+          "top": 9984,
+          "right": 1088,
+          "bottom": 10720,
+          "left": 352
+        }
+      }
+    ],
+    "bgImages": [
+      {
+        "tag": "SPAN",
+        "className": "carousel-control-prev-icon",
+        "backgroundImage": "url(\"data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3E%3Cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0'/%3E%3C/svg%3E\")"
+      },
+      {
+        "tag": "SPAN",
+        "className": "carousel-control-next-icon",
+        "backgroundImage": "url(\"data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3E%3Cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708'/%3E%3C/svg%3E\")"
+      },
+      {
+        "tag": "DIV",
+        "className": "",
+        "backgroundImage": "url(\"https://snowfield-ae7a2.web.app/static/media/back.7e4219e680f8d24ff743.jpg\")"
+      }
+    ],
+    "iframes": [],
+    "styles": {
+      "bodyFont": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "bodySize": "16px",
+      "bodyBg": "rgb(255, 255, 255)",
+      "bodyColor": "rgb(33, 37, 41)",
+      "h1Font": null,
+      "h1Size": null,
+      "uniqueFonts": [
+        "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      ],
+      "uniqueTextColors": [
+        "rgb(33, 37, 41)",
+        "rgb(0, 0, 0)",
+        "rgb(255, 255, 255)"
+      ],
+      "uniqueBgColors": [
+        "rgb(255, 255, 255)",
+        "rgb(0, 0, 0)"
+      ]
+    },
+    "stylesheets": [
+      {
+        "tag": "LINK",
+        "href": "https://snowfield-ae7a2.web.app/static/css/main.17ed0c61.css",
+        "inlineLength": 0
+      }
+    ],
+    "scripts": [
+      {
+        "src": "https://snowfield-ae7a2.web.app/static/js/main.92eac122.js",
+        "type": null,
+        "inlinePreview": null
+      }
+    ],
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "scrollHeight": 10855,
+    "htmlLength": 5930
+  },
+  "mobile": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "horizontalOverflow": false,
+    "scrollHeight": 4969
+  },
+  "subpages": []
+}

@@ -1,0 +1,2016 @@
+{
+  "venue_name": "Snow Field Pizza Point",
+  "established": 2004,
+  "whatsapp_digits": "919700880266",
+  "call_phone": "+91 97008 80266",
+  "address": "Shop No. 13 & 14, First Floor, U-Con Plaza (U Can Plaza), Park Road, Kurnool, Andhra Pradesh 518001, India",
+  "hours": "11:00 AM – 10:00 PM Daily",
+  "total_items": 139,
+  "categories": [
+    {
+      "category": "Family Pizzas",
+      "slug": "family-pizzas",
+      "cover_image": "assets/images/dishes/sf-001.jpg",
+      "item_count": 5,
+      "subcategories": [
+        {
+          "subcategory": "Family Sharing Pizzas",
+          "items": [
+            {
+              "id": "sf-001",
+              "name": "American Chicken Pizza",
+              "category": "Family Pizzas",
+              "category_slug": "family-pizzas",
+              "subcategory": "Family Sharing Pizzas",
+              "price": 350,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-001.jpg"
+            },
+            {
+              "id": "sf-002",
+              "name": "Snow Field Special Chicken Pizza",
+              "category": "Family Pizzas",
+              "category_slug": "family-pizzas",
+              "subcategory": "Family Sharing Pizzas",
+              "price": 400,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-002.jpg"
+            },
+            {
+              "id": "sf-003",
+              "name": "Big Boy Veg Pizza",
+              "category": "Family Pizzas",
+              "category_slug": "family-pizzas",
+              "subcategory": "Family Sharing Pizzas",
+              "price": 320,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-003.jpg"
+            },
+            {
+              "id": "sf-004",
+              "name": "Snow Field Special Veg pizza",
+              "category": "Family Pizzas",
+              "category_slug": "family-pizzas",
+              "subcategory": "Family Sharing Pizzas",
+              "price": 370,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-004.jpg"
+            },
+            {
+              "id": "sf-005",
+              "name": "Snow Field Special Egg Pizza",
+              "category": "Family Pizzas",
+              "category_slug": "family-pizzas",
+              "subcategory": "Family Sharing Pizzas",
+              "price": 350,
+              "swiggy_price": null,
+              "dietary": "egg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-005.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Special Pizzas",
+      "slug": "special-pizzas",
+      "cover_image": "assets/images/dishes/sf-006.jpg",
+      "item_count": 15,
+      "subcategories": [
+        {
+          "subcategory": "Chef Special Pizzas",
+          "items": [
+            {
+              "id": "sf-006",
+              "name": "Chicken Tikka Pizza",
+              "category": "Special Pizzas",
+              "category_slug": "special-pizzas",
+              "subcategory": "Chef Special Pizzas",
+              "price": 220,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-006.jpg"
+            },
+            {
+              "id": "sf-007",
+              "name": "BBQ Chicken Pizza",
+              "category": "Special Pizzas",
+              "category_slug": "special-pizzas",
+              "subcategory": "Chef Special Pizzas",
+              "price": 220,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-007.jpg"
+            },
+            {
+              "id": "sf-008",
+              "name": "Tandoori Chicken Pizza",
+              "category": "Special Pizzas",
+              "category_slug": "special-pizzas",
+              "subcategory": "Chef Special Pizzas",
+              "price": 220,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-008.jpg"
+            },
+            {
+              "id": "sf-009",
+              "name": "Mushroom Chicken Pizza",
+              "category": "Special Pizzas",
+              "category_slug": "special-pizzas",
+              "subcategory": "Chef Special Pizzas",
+              "price": 220,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-009.jpg"
+            },
+            {
+              "id": "sf-010",
+              "name": "Olives Chicken Pizza",
+              "category": "Special Pizzas",
+              "category_slug": "special-pizzas",
+              "subcategory": "Chef Special Pizzas",
+              "price": 220,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-010.jpg"
+            },
+            {
+              "id": "sf-011",
+              "name": "Chicken Full house Pizza",
+              "category": "Special Pizzas",
+              "category_slug": "special-pizzas",
+              "subcategory": "Chef Special Pizzas",
+              "price": 280,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-011.jpg"
+            },
+            {
+              "id": "sf-012",
+              "name": "Red Paprika Chicken Pizza",
+              "category": "Special Pizzas",
+              "category_slug": "special-pizzas",
+              "subcategory": "Chef Special Pizzas",
+              "price": 240,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-012.jpg"
+            },
+            {
+              "id": "sf-013",
+              "name": "Italian Chicken Pizza",
+              "category": "Special Pizzas",
+              "category_slug": "special-pizzas",
+              "subcategory": "Chef Special Pizzas",
+              "price": 270,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-013.jpg"
+            },
+            {
+              "id": "sf-014",
+              "name": "Double Spicy Chicken Pizza",
+              "category": "Special Pizzas",
+              "category_slug": "special-pizzas",
+              "subcategory": "Chef Special Pizzas",
+              "price": 220,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-014.jpg"
+            },
+            {
+              "id": "sf-015",
+              "name": "Mushroom Veg Pizza",
+              "category": "Special Pizzas",
+              "category_slug": "special-pizzas",
+              "subcategory": "Chef Special Pizzas",
+              "price": 200,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-015.jpg"
+            },
+            {
+              "id": "sf-016",
+              "name": "Paneer Veg Tikka Pizza",
+              "category": "Special Pizzas",
+              "category_slug": "special-pizzas",
+              "subcategory": "Chef Special Pizzas",
+              "price": 200,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-016.jpg"
+            },
+            {
+              "id": "sf-017",
+              "name": "Olives Veg Pizza",
+              "category": "Special Pizzas",
+              "category_slug": "special-pizzas",
+              "subcategory": "Chef Special Pizzas",
+              "price": 200,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-017.jpg"
+            },
+            {
+              "id": "sf-018",
+              "name": "Veg Full house Pizza",
+              "category": "Special Pizzas",
+              "category_slug": "special-pizzas",
+              "subcategory": "Chef Special Pizzas",
+              "price": 250,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-018.jpg"
+            },
+            {
+              "id": "sf-019",
+              "name": "Italian Veg Pizza",
+              "category": "Special Pizzas",
+              "category_slug": "special-pizzas",
+              "subcategory": "Chef Special Pizzas",
+              "price": 250,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-019.jpg"
+            },
+            {
+              "id": "sf-020",
+              "name": "Red Paprika Veg Pizza",
+              "category": "Special Pizzas",
+              "category_slug": "special-pizzas",
+              "subcategory": "Chef Special Pizzas",
+              "price": 240,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-020.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Classic Pizzas",
+      "slug": "classic-pizzas",
+      "cover_image": "assets/images/dishes/sf-021.jpg",
+      "item_count": 18,
+      "subcategories": [
+        {
+          "subcategory": "Non-Veg Pizzas",
+          "items": [
+            {
+              "id": "sf-021",
+              "name": "Chicken Cheese Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Non-Veg Pizzas",
+              "price": 160,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": true,
+              "bestseller_note": "2,200+ Swiggy ratings",
+              "image": "assets/images/dishes/sf-021.jpg"
+            },
+            {
+              "id": "sf-022",
+              "name": "Kaju Chicken Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Non-Veg Pizzas",
+              "price": 190,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": true,
+              "bestseller_note": "770 Swiggy ratings",
+              "image": "assets/images/dishes/sf-022.jpg"
+            },
+            {
+              "id": "sf-023",
+              "name": "Spicy Chicken Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Non-Veg Pizzas",
+              "price": 170,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": true,
+              "bestseller_note": "668 Swiggy ratings",
+              "image": "assets/images/dishes/sf-023.jpg"
+            },
+            {
+              "id": "sf-024",
+              "name": "Corn Chicken Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Non-Veg Pizzas",
+              "price": 190,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-024.jpg"
+            },
+            {
+              "id": "sf-025",
+              "name": "Butter Chicken Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Non-Veg Pizzas",
+              "price": 170,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": true,
+              "bestseller_note": "210 Swiggy ratings",
+              "image": "assets/images/dishes/sf-025.jpg"
+            },
+            {
+              "id": "sf-026",
+              "name": "Red Chilli Flakes Chicken Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Non-Veg Pizzas",
+              "price": 180,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-026.jpg"
+            },
+            {
+              "id": "sf-027",
+              "name": "Paneer Chicken Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Non-Veg Pizzas",
+              "price": 190,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-027.jpg"
+            },
+            {
+              "id": "sf-028",
+              "name": "Chilli Chicken Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Non-Veg Pizzas",
+              "price": 170,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-028.jpg"
+            },
+            {
+              "id": "sf-029",
+              "name": "Special Chicken Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Non-Veg Pizzas",
+              "price": 220,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": true,
+              "bestseller_note": "357 Swiggy ratings",
+              "image": "assets/images/dishes/sf-029.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "Veg Pizzas",
+          "items": [
+            {
+              "id": "sf-030",
+              "name": "Veg Cheese Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Veg Pizzas",
+              "price": 150,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": true,
+              "bestseller_note": "783 Swiggy ratings",
+              "image": "assets/images/dishes/sf-030.jpg"
+            },
+            {
+              "id": "sf-031",
+              "name": "Kaju Veg Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Veg Pizzas",
+              "price": 180,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": true,
+              "bestseller_note": "475 Swiggy ratings",
+              "image": "assets/images/dishes/sf-031.png"
+            },
+            {
+              "id": "sf-032",
+              "name": "Spicy Veg Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Veg Pizzas",
+              "price": 160,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-032.jpg"
+            },
+            {
+              "id": "sf-033",
+              "name": "Corn Veg Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Veg Pizzas",
+              "price": 180,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": true,
+              "bestseller_note": "496 Swiggy ratings (American Corn Veg)",
+              "image": "assets/images/dishes/sf-033.jpg"
+            },
+            {
+              "id": "sf-034",
+              "name": "Butter Veg Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Veg Pizzas",
+              "price": 160,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-034.jpg"
+            },
+            {
+              "id": "sf-035",
+              "name": "Chilli Veg Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Veg Pizzas",
+              "price": 160,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-035.jpg"
+            },
+            {
+              "id": "sf-036",
+              "name": "Special Veg Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Veg Pizzas",
+              "price": 190,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-036.jpg"
+            },
+            {
+              "id": "sf-037",
+              "name": "Capsicum Veg Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Veg Pizzas",
+              "price": 160,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-037.jpg"
+            },
+            {
+              "id": "sf-038",
+              "name": "Red Chilli Veg Pizza",
+              "category": "Classic Pizzas",
+              "category_slug": "classic-pizzas",
+              "subcategory": "Veg Pizzas",
+              "price": 170,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-038.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Ice Creams & Sundaes",
+      "slug": "ice-creams-sundaes",
+      "cover_image": "assets/images/dishes/sf-039.jpg",
+      "item_count": 21,
+      "subcategories": [
+        {
+          "subcategory": "Single Scoop Flavours",
+          "items": [
+            {
+              "id": "sf-039",
+              "name": "Vanilla",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Single Scoop Flavours",
+              "price": 70,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-039.jpg"
+            },
+            {
+              "id": "sf-040",
+              "name": "Chocolate",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Single Scoop Flavours",
+              "price": 80,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-040.jpg"
+            },
+            {
+              "id": "sf-041",
+              "name": "Strawberry",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Single Scoop Flavours",
+              "price": 80,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-041.jpg"
+            },
+            {
+              "id": "sf-042",
+              "name": "Mango",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Single Scoop Flavours",
+              "price": 80,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-042.jpg"
+            },
+            {
+              "id": "sf-043",
+              "name": "Italian Delight",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Single Scoop Flavours",
+              "price": 80,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-043.jpg"
+            },
+            {
+              "id": "sf-044",
+              "name": "Butter Scotch",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Single Scoop Flavours",
+              "price": 80,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-044.jpg"
+            },
+            {
+              "id": "sf-045",
+              "name": "Pista Green",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Single Scoop Flavours",
+              "price": 80,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-045.jpg"
+            },
+            {
+              "id": "sf-046",
+              "name": "Orange",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Single Scoop Flavours",
+              "price": 80,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-046.jpg"
+            },
+            {
+              "id": "sf-047",
+              "name": "Kulfi",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Single Scoop Flavours",
+              "price": 80,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-047.jpg"
+            },
+            {
+              "id": "sf-048",
+              "name": "Black Currant",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Single Scoop Flavours",
+              "price": 90,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-048.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "Signature Sundaes & Bowls",
+          "items": [
+            {
+              "id": "sf-049",
+              "name": "Dry Nuts Special",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Signature Sundaes & Bowls",
+              "price": 150,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-049.jpg"
+            },
+            {
+              "id": "sf-050",
+              "name": "Badam House",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Signature Sundaes & Bowls",
+              "price": 150,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-050.jpg"
+            },
+            {
+              "id": "sf-051",
+              "name": "Honey Almond",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Signature Sundaes & Bowls",
+              "price": 150,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-051.jpg"
+            },
+            {
+              "id": "sf-052",
+              "name": "5 in 1",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Signature Sundaes & Bowls",
+              "price": 150,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-052.jpg"
+            },
+            {
+              "id": "sf-053",
+              "name": "Royal Temptation",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Signature Sundaes & Bowls",
+              "price": 140,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-053.jpg"
+            },
+            {
+              "id": "sf-054",
+              "name": "Teenage Craze",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Signature Sundaes & Bowls",
+              "price": 140,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-054.jpg"
+            },
+            {
+              "id": "sf-055",
+              "name": "Double Sundae",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Signature Sundaes & Bowls",
+              "price": 140,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-055.jpg"
+            },
+            {
+              "id": "sf-056",
+              "name": "Titanic",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Signature Sundaes & Bowls",
+              "price": 140,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-056.jpg"
+            },
+            {
+              "id": "sf-057",
+              "name": "Light House",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Signature Sundaes & Bowls",
+              "price": 150,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-057.jpg"
+            },
+            {
+              "id": "sf-058",
+              "name": "Special Family Bowl",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Signature Sundaes & Bowls",
+              "price": 450,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-058.jpg"
+            },
+            {
+              "id": "sf-059",
+              "name": "Special Fruit Salad",
+              "category": "Ice Creams & Sundaes",
+              "category_slug": "ice-creams-sundaes",
+              "subcategory": "Signature Sundaes & Bowls",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-059.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Milkshakes & Thick Shakes",
+      "slug": "milkshakes-thick-shakes",
+      "cover_image": "assets/images/dishes/sf-060.jpg",
+      "item_count": 12,
+      "subcategories": [
+        {
+          "subcategory": "Classic Milkshakes",
+          "items": [
+            {
+              "id": "sf-060",
+              "name": "Vanilla",
+              "category": "Milkshakes & Thick Shakes",
+              "category_slug": "milkshakes-thick-shakes",
+              "subcategory": "Classic Milkshakes",
+              "price": 90,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-060.jpg"
+            },
+            {
+              "id": "sf-061",
+              "name": "Chocolate",
+              "category": "Milkshakes & Thick Shakes",
+              "category_slug": "milkshakes-thick-shakes",
+              "subcategory": "Classic Milkshakes",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-061.jpg"
+            },
+            {
+              "id": "sf-062",
+              "name": "Strawberry",
+              "category": "Milkshakes & Thick Shakes",
+              "category_slug": "milkshakes-thick-shakes",
+              "subcategory": "Classic Milkshakes",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-062.jpg"
+            },
+            {
+              "id": "sf-063",
+              "name": "Mango",
+              "category": "Milkshakes & Thick Shakes",
+              "category_slug": "milkshakes-thick-shakes",
+              "subcategory": "Classic Milkshakes",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-063.jpg"
+            },
+            {
+              "id": "sf-064",
+              "name": "Rich Chocolate",
+              "category": "Milkshakes & Thick Shakes",
+              "category_slug": "milkshakes-thick-shakes",
+              "subcategory": "Classic Milkshakes",
+              "price": 120,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-064.jpg"
+            },
+            {
+              "id": "sf-065",
+              "name": "Butter Scotch",
+              "category": "Milkshakes & Thick Shakes",
+              "category_slug": "milkshakes-thick-shakes",
+              "subcategory": "Classic Milkshakes",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-065.jpg"
+            },
+            {
+              "id": "sf-066",
+              "name": "Pista Green",
+              "category": "Milkshakes & Thick Shakes",
+              "category_slug": "milkshakes-thick-shakes",
+              "subcategory": "Classic Milkshakes",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-066.jpg"
+            },
+            {
+              "id": "sf-067",
+              "name": "Cold Coffee",
+              "category": "Milkshakes & Thick Shakes",
+              "category_slug": "milkshakes-thick-shakes",
+              "subcategory": "Classic Milkshakes",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-067.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "Rich Thick Shakes",
+          "items": [
+            {
+              "id": "sf-068",
+              "name": "Oreo Thick Shake",
+              "category": "Milkshakes & Thick Shakes",
+              "category_slug": "milkshakes-thick-shakes",
+              "subcategory": "Rich Thick Shakes",
+              "price": 150,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-068.jpg"
+            },
+            {
+              "id": "sf-069",
+              "name": "Dry Nut Thick Shake",
+              "category": "Milkshakes & Thick Shakes",
+              "category_slug": "milkshakes-thick-shakes",
+              "subcategory": "Rich Thick Shakes",
+              "price": 180,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-069.jpg"
+            },
+            {
+              "id": "sf-070",
+              "name": "Kit-Kat Thick Shake",
+              "category": "Milkshakes & Thick Shakes",
+              "category_slug": "milkshakes-thick-shakes",
+              "subcategory": "Rich Thick Shakes",
+              "price": 160,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-070.jpg"
+            },
+            {
+              "id": "sf-071",
+              "name": "Chocolate Thick Shake",
+              "category": "Milkshakes & Thick Shakes",
+              "category_slug": "milkshakes-thick-shakes",
+              "subcategory": "Rich Thick Shakes",
+              "price": 160,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-071.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Hot Dogs & Quick Bites",
+      "slug": "hot-dogs-quick-bites",
+      "cover_image": "assets/images/dishes/sf-072.jpg",
+      "item_count": 20,
+      "subcategories": [
+        {
+          "subcategory": "Grilled Hot Dogs",
+          "items": [
+            {
+              "id": "sf-072",
+              "name": "Chicken Paneer Hot Dogs",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Grilled Hot Dogs",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-072.jpg"
+            },
+            {
+              "id": "sf-073",
+              "name": "Chicken Cheese Hot Dogs",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Grilled Hot Dogs",
+              "price": 90,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-073.jpg"
+            },
+            {
+              "id": "sf-074",
+              "name": "Chicken Butter Hot Dogs",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Grilled Hot Dogs",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-074.jpg"
+            },
+            {
+              "id": "sf-075",
+              "name": "Chicken Chilli Hot Dogs",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Grilled Hot Dogs",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-075.png"
+            },
+            {
+              "id": "sf-076",
+              "name": "Chicken Spicy Hot Dogs",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Grilled Hot Dogs",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-076.png"
+            },
+            {
+              "id": "sf-077",
+              "name": "Veg Spicy Hot Dogs",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Grilled Hot Dogs",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-077.webp"
+            },
+            {
+              "id": "sf-078",
+              "name": "Veg Paneer Hot Dogs",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Grilled Hot Dogs",
+              "price": 90,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-078.png"
+            },
+            {
+              "id": "sf-079",
+              "name": "Veg Butter Hot Dogs",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Grilled Hot Dogs",
+              "price": 90,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-079.jpg"
+            },
+            {
+              "id": "sf-080",
+              "name": "Veg Tomato Hot Dogs",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Grilled Hot Dogs",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-080.jpg"
+            },
+            {
+              "id": "sf-081",
+              "name": "Veg Cheese Hot Dogs",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Grilled Hot Dogs",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-081.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "Crispy Quick Bites",
+          "items": [
+            {
+              "id": "sf-082",
+              "name": "Chicken Pops (12 Pcs)",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Crispy Quick Bites",
+              "price": 120,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-082.jpg"
+            },
+            {
+              "id": "sf-083",
+              "name": "Chicken Spicy Nuggets (06 Pcs)",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Crispy Quick Bites",
+              "price": 130,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-083.jpg"
+            },
+            {
+              "id": "sf-084",
+              "name": "Chicken Fingers (05 Pcs)",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Crispy Quick Bites",
+              "price": 120,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-084.jpg"
+            },
+            {
+              "id": "sf-085",
+              "name": "Chicken Wings (04 Pcs)",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Crispy Quick Bites",
+              "price": 180,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-085.jpg"
+            },
+            {
+              "id": "sf-086",
+              "name": "Chicken Cutlet (02 pcs)",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Crispy Quick Bites",
+              "price": 130,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-086.jpg"
+            },
+            {
+              "id": "sf-087",
+              "name": "Veg Pop's (12 Pcs)",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Crispy Quick Bites",
+              "price": 80,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-087.jpg"
+            },
+            {
+              "id": "sf-088",
+              "name": "Veg Fingers (4 Pcs)",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Crispy Quick Bites",
+              "price": 80,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-088.jpg"
+            },
+            {
+              "id": "sf-089",
+              "name": "Veg Smilies (5 Pcs)",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Crispy Quick Bites",
+              "price": 80,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-089.jpg"
+            },
+            {
+              "id": "sf-090",
+              "name": "Veg Cutlet (2 Pcs)",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Crispy Quick Bites",
+              "price": 90,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-090.png"
+            },
+            {
+              "id": "sf-091",
+              "name": "Aloo Tikki's (4 Pcs)",
+              "category": "Hot Dogs & Quick Bites",
+              "category_slug": "hot-dogs-quick-bites",
+              "subcategory": "Crispy Quick Bites",
+              "price": 80,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-091.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Burgers & French Fries",
+      "slug": "burgers-french-fries",
+      "cover_image": "assets/images/dishes/sf-092.jpg",
+      "item_count": 15,
+      "subcategories": [
+        {
+          "subcategory": "French Fries",
+          "items": [
+            {
+              "id": "sf-092",
+              "name": "Salted French Fries",
+              "category": "Burgers & French Fries",
+              "category_slug": "burgers-french-fries",
+              "subcategory": "French Fries",
+              "price": 80,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-092.jpg"
+            },
+            {
+              "id": "sf-093",
+              "name": "Spicy French Fries",
+              "category": "Burgers & French Fries",
+              "category_slug": "burgers-french-fries",
+              "subcategory": "French Fries",
+              "price": 90,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-093.jpg"
+            },
+            {
+              "id": "sf-094",
+              "name": "Peri Peri French Fries",
+              "category": "Burgers & French Fries",
+              "category_slug": "burgers-french-fries",
+              "subcategory": "French Fries",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-094.jpg"
+            },
+            {
+              "id": "sf-095",
+              "name": "Cheesy French Fries",
+              "category": "Burgers & French Fries",
+              "category_slug": "burgers-french-fries",
+              "subcategory": "French Fries",
+              "price": 150,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-095.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "Non-Veg Burgers",
+          "items": [
+            {
+              "id": "sf-096",
+              "name": "Chicken Cheese Burger",
+              "category": "Burgers & French Fries",
+              "category_slug": "burgers-french-fries",
+              "subcategory": "Non-Veg Burgers",
+              "price": 90,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-096.jpg"
+            },
+            {
+              "id": "sf-097",
+              "name": "Paneer Tikka Chicken Burger",
+              "category": "Burgers & French Fries",
+              "category_slug": "burgers-french-fries",
+              "subcategory": "Non-Veg Burgers",
+              "price": 130,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-097.jpg"
+            },
+            {
+              "id": "sf-098",
+              "name": "Chicken Chilli Burger",
+              "category": "Burgers & French Fries",
+              "category_slug": "burgers-french-fries",
+              "subcategory": "Non-Veg Burgers",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-098.jpg"
+            },
+            {
+              "id": "sf-099",
+              "name": "Butter Chicken Burger",
+              "category": "Burgers & French Fries",
+              "category_slug": "burgers-french-fries",
+              "subcategory": "Non-Veg Burgers",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-099.jpg"
+            },
+            {
+              "id": "sf-100",
+              "name": "Crunchy Chicken Burger",
+              "category": "Burgers & French Fries",
+              "category_slug": "burgers-french-fries",
+              "subcategory": "Non-Veg Burgers",
+              "price": 130,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-100.jpg"
+            },
+            {
+              "id": "sf-101",
+              "name": "Special Chicken Burger",
+              "category": "Burgers & French Fries",
+              "category_slug": "burgers-french-fries",
+              "subcategory": "Non-Veg Burgers",
+              "price": 120,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-101.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "Veg Burgers",
+          "items": [
+            {
+              "id": "sf-102",
+              "name": "Veg Cheese Burger",
+              "category": "Burgers & French Fries",
+              "category_slug": "burgers-french-fries",
+              "subcategory": "Veg Burgers",
+              "price": 90,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-102.jpg"
+            },
+            {
+              "id": "sf-103",
+              "name": "Paneer Tikka Veg Burger",
+              "category": "Burgers & French Fries",
+              "category_slug": "burgers-french-fries",
+              "subcategory": "Veg Burgers",
+              "price": 130,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-103.jpg"
+            },
+            {
+              "id": "sf-104",
+              "name": "Butter Veg Burger",
+              "category": "Burgers & French Fries",
+              "category_slug": "burgers-french-fries",
+              "subcategory": "Veg Burgers",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-104.jpg"
+            },
+            {
+              "id": "sf-105",
+              "name": "Veg Chilli Burger",
+              "category": "Burgers & French Fries",
+              "category_slug": "burgers-french-fries",
+              "subcategory": "Veg Burgers",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-105.jpg"
+            },
+            {
+              "id": "sf-106",
+              "name": "Special Veg Burger",
+              "category": "Burgers & French Fries",
+              "category_slug": "burgers-french-fries",
+              "subcategory": "Veg Burgers",
+              "price": 120,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-106.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Frankies & Sandwiches",
+      "slug": "frankies-sandwiches",
+      "cover_image": "assets/images/dishes/sf-107.jpg",
+      "item_count": 14,
+      "subcategories": [
+        {
+          "subcategory": "Grilled Sandwiches",
+          "items": [
+            {
+              "id": "sf-107",
+              "name": "Grill Chicken Sandwich",
+              "category": "Frankies & Sandwiches",
+              "category_slug": "frankies-sandwiches",
+              "subcategory": "Grilled Sandwiches",
+              "price": 120,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-107.jpg"
+            },
+            {
+              "id": "sf-108",
+              "name": "Special Chicken Sandwich",
+              "category": "Frankies & Sandwiches",
+              "category_slug": "frankies-sandwiches",
+              "subcategory": "Grilled Sandwiches",
+              "price": 150,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-108.jpg"
+            },
+            {
+              "id": "sf-109",
+              "name": "Grill Veg Sandwich",
+              "category": "Frankies & Sandwiches",
+              "category_slug": "frankies-sandwiches",
+              "subcategory": "Grilled Sandwiches",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-109.jpg"
+            },
+            {
+              "id": "sf-110",
+              "name": "Special Veg Sandwich",
+              "category": "Frankies & Sandwiches",
+              "category_slug": "frankies-sandwiches",
+              "subcategory": "Grilled Sandwiches",
+              "price": 140,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-110.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "Non-Veg Frankies",
+          "items": [
+            {
+              "id": "sf-111",
+              "name": "Chicken Cheese Frankie",
+              "category": "Frankies & Sandwiches",
+              "category_slug": "frankies-sandwiches",
+              "subcategory": "Non-Veg Frankies",
+              "price": 80,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-111.jpg"
+            },
+            {
+              "id": "sf-112",
+              "name": "Chicken Butter Frankie",
+              "category": "Frankies & Sandwiches",
+              "category_slug": "frankies-sandwiches",
+              "subcategory": "Non-Veg Frankies",
+              "price": 90,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-112.jpg"
+            },
+            {
+              "id": "sf-113",
+              "name": "Chicken Paneer Frankie",
+              "category": "Frankies & Sandwiches",
+              "category_slug": "frankies-sandwiches",
+              "subcategory": "Non-Veg Frankies",
+              "price": 90,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-113.jpg"
+            },
+            {
+              "id": "sf-114",
+              "name": "Chicken Corn Frankie",
+              "category": "Frankies & Sandwiches",
+              "category_slug": "frankies-sandwiches",
+              "subcategory": "Non-Veg Frankies",
+              "price": 90,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-114.jpg"
+            },
+            {
+              "id": "sf-115",
+              "name": "Special Chicken Frankie",
+              "category": "Frankies & Sandwiches",
+              "category_slug": "frankies-sandwiches",
+              "subcategory": "Non-Veg Frankies",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-115.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "Veg Frankies",
+          "items": [
+            {
+              "id": "sf-116",
+              "name": "Veg Cheese Frankie",
+              "category": "Frankies & Sandwiches",
+              "category_slug": "frankies-sandwiches",
+              "subcategory": "Veg Frankies",
+              "price": 70,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-116.jpg"
+            },
+            {
+              "id": "sf-117",
+              "name": "Veg Butter Frankie",
+              "category": "Frankies & Sandwiches",
+              "category_slug": "frankies-sandwiches",
+              "subcategory": "Veg Frankies",
+              "price": 90,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-117.jpg"
+            },
+            {
+              "id": "sf-118",
+              "name": "Veg Paneer Frankie",
+              "category": "Frankies & Sandwiches",
+              "category_slug": "frankies-sandwiches",
+              "subcategory": "Veg Frankies",
+              "price": 90,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-118.jpg"
+            },
+            {
+              "id": "sf-119",
+              "name": "Veg Corn Frankie",
+              "category": "Frankies & Sandwiches",
+              "category_slug": "frankies-sandwiches",
+              "subcategory": "Veg Frankies",
+              "price": 90,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-119.jpg"
+            },
+            {
+              "id": "sf-120",
+              "name": "Special Veg Frankie",
+              "category": "Frankies & Sandwiches",
+              "category_slug": "frankies-sandwiches",
+              "subcategory": "Veg Frankies",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-120.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Tacos & Lava Cakes",
+      "slug": "tacos-lava-cakes",
+      "cover_image": "assets/images/dishes/sf-121.jpg",
+      "item_count": 6,
+      "subcategories": [
+        {
+          "subcategory": "Crunchy Tacos",
+          "items": [
+            {
+              "id": "sf-121",
+              "name": "Special Chicken Taco",
+              "category": "Tacos & Lava Cakes",
+              "category_slug": "tacos-lava-cakes",
+              "subcategory": "Crunchy Tacos",
+              "price": 130,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-121.jpg"
+            },
+            {
+              "id": "sf-122",
+              "name": "Special Veg Taco",
+              "category": "Tacos & Lava Cakes",
+              "category_slug": "tacos-lava-cakes",
+              "subcategory": "Crunchy Tacos",
+              "price": 100,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-122.jpg"
+            },
+            {
+              "id": "sf-123",
+              "name": "Special Egg Taco",
+              "category": "Tacos & Lava Cakes",
+              "category_slug": "tacos-lava-cakes",
+              "subcategory": "Crunchy Tacos",
+              "price": 120,
+              "swiggy_price": null,
+              "dietary": "egg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-123.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "Molten Lava Cakes",
+          "items": [
+            {
+              "id": "sf-124",
+              "name": "Lava Cake with Ice-cream",
+              "category": "Tacos & Lava Cakes",
+              "category_slug": "tacos-lava-cakes",
+              "subcategory": "Molten Lava Cakes",
+              "price": 160,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-124.jpg"
+            },
+            {
+              "id": "sf-125",
+              "name": "Lava Cake with Hot Chocolate",
+              "category": "Tacos & Lava Cakes",
+              "category_slug": "tacos-lava-cakes",
+              "subcategory": "Molten Lava Cakes",
+              "price": 180,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-125.jpg"
+            },
+            {
+              "id": "sf-126",
+              "name": "Special Lava Cake",
+              "category": "Tacos & Lava Cakes",
+              "category_slug": "tacos-lava-cakes",
+              "subcategory": "Molten Lava Cakes",
+              "price": 200,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-126.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Mojitos & Sodas",
+      "slug": "mojitos-sodas",
+      "cover_image": "assets/images/dishes/sf-127.jpg",
+      "item_count": 6,
+      "subcategories": [
+        {
+          "subcategory": "Mocktails & Mojitos",
+          "items": [
+            {
+              "id": "sf-127",
+              "name": "Blue Virgin Mojito",
+              "category": "Mojitos & Sodas",
+              "category_slug": "mojitos-sodas",
+              "subcategory": "Mocktails & Mojitos",
+              "price": 120,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-127.jpg"
+            },
+            {
+              "id": "sf-128",
+              "name": "Mint & Lime Mojito",
+              "category": "Mojitos & Sodas",
+              "category_slug": "mojitos-sodas",
+              "subcategory": "Mocktails & Mojitos",
+              "price": 120,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-128.jpg"
+            },
+            {
+              "id": "sf-129",
+              "name": "Water Melon Mojito",
+              "category": "Mojitos & Sodas",
+              "category_slug": "mojitos-sodas",
+              "subcategory": "Mocktails & Mojitos",
+              "price": 120,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-129.jpg"
+            },
+            {
+              "id": "sf-130",
+              "name": "Masala & Jeera Mojito",
+              "category": "Mojitos & Sodas",
+              "category_slug": "mojitos-sodas",
+              "subcategory": "Mocktails & Mojitos",
+              "price": 120,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-130.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "Sodas & Lassi",
+          "items": [
+            {
+              "id": "sf-131",
+              "name": "Salt & Soda",
+              "category": "Mojitos & Sodas",
+              "category_slug": "mojitos-sodas",
+              "subcategory": "Sodas & Lassi",
+              "price": 80,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-131.jpg"
+            },
+            {
+              "id": "sf-132",
+              "name": "Sweet Lassi",
+              "category": "Mojitos & Sodas",
+              "category_slug": "mojitos-sodas",
+              "subcategory": "Sodas & Lassi",
+              "price": 80,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-132.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Egg Specials & Momos",
+      "slug": "egg-specials-momos",
+      "cover_image": "assets/images/dishes/sf-133.jpg",
+      "item_count": 7,
+      "subcategories": [
+        {
+          "subcategory": "Egg Specials",
+          "items": [
+            {
+              "id": "sf-133",
+              "name": "Egg Pizza",
+              "category": "Egg Specials & Momos",
+              "category_slug": "egg-specials-momos",
+              "subcategory": "Egg Specials",
+              "price": 180,
+              "swiggy_price": null,
+              "dietary": "egg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-133.jpg"
+            },
+            {
+              "id": "sf-134",
+              "name": "Egg Sandwich",
+              "category": "Egg Specials & Momos",
+              "category_slug": "egg-specials-momos",
+              "subcategory": "Egg Specials",
+              "price": 140,
+              "swiggy_price": null,
+              "dietary": "egg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-134.jpg"
+            },
+            {
+              "id": "sf-135",
+              "name": "Egg Burger",
+              "category": "Egg Specials & Momos",
+              "category_slug": "egg-specials-momos",
+              "subcategory": "Egg Specials",
+              "price": 130,
+              "swiggy_price": null,
+              "dietary": "egg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-135.jpg"
+            },
+            {
+              "id": "sf-136",
+              "name": "Egg Hot Dog",
+              "category": "Egg Specials & Momos",
+              "category_slug": "egg-specials-momos",
+              "subcategory": "Egg Specials",
+              "price": 140,
+              "swiggy_price": null,
+              "dietary": "egg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-136.jpg"
+            },
+            {
+              "id": "sf-137",
+              "name": "Egg Frankie",
+              "category": "Egg Specials & Momos",
+              "category_slug": "egg-specials-momos",
+              "subcategory": "Egg Specials",
+              "price": 130,
+              "swiggy_price": null,
+              "dietary": "egg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-137.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "Crispy Momos",
+          "items": [
+            {
+              "id": "sf-138",
+              "name": "Fried Veg Momos (6)",
+              "category": "Egg Specials & Momos",
+              "category_slug": "egg-specials-momos",
+              "subcategory": "Crispy Momos",
+              "price": 150,
+              "swiggy_price": null,
+              "dietary": "veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-138.jpg"
+            },
+            {
+              "id": "sf-139",
+              "name": "Fried Chicken Momos (6)",
+              "category": "Egg Specials & Momos",
+              "category_slug": "egg-specials-momos",
+              "subcategory": "Crispy Momos",
+              "price": 160,
+              "swiggy_price": null,
+              "dietary": "non-veg",
+              "bestseller": false,
+              "bestseller_note": null,
+              "image": "assets/images/dishes/sf-139.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Local agent/editor tooling
+.agents/
+.impeccable/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

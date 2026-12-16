@@ -1,0 +1,813 @@
+{
+  "downloadedMedia": [
+    {
+      "url": "https://snowfield-ae7a2.web.app/static/media/logo.c6ef0211fc847acc10cd.png",
+      "file": "logo.c6ef0211fc847acc10cd.png",
+      "bytes": 207943
+    },
+    {
+      "url": "https://snowfield-ae7a2.web.app/static/media/wel.0f376159539b4e577eac.jpg",
+      "file": "wel.0f376159539b4e577eac.jpg",
+      "bytes": 99974
+    },
+    {
+      "url": "https://snowfield-ae7a2.web.app/static/media/ame.3c0b19963a4f0ed0ed93.jpg",
+      "file": "ame.3c0b19963a4f0ed0ed93.jpg",
+      "bytes": 154597
+    },
+    {
+      "url": "https://snowfield-ae7a2.web.app/static/media/lav.7d4c2459ff5cc7ec9d37.jpg",
+      "file": "lav.7d4c2459ff5cc7ec9d37.jpg",
+      "bytes": 114574
+    },
+    {
+      "url": "https://snowfield-ae7a2.web.app/static/media/md9.24a9a6b0e4feec81fd18.jpg",
+      "file": "md9.24a9a6b0e4feec81fd18.jpg",
+      "bytes": 153892
+    },
+    {
+      "url": "https://snowfield-ae7a2.web.app/static/media/md10.3d3c60211fc4dd9441c5.jpg",
+      "file": "md10.3d3c60211fc4dd9441c5.jpg",
+      "bytes": 133868
+    },
+    {
+      "url": "https://snowfield-ae7a2.web.app/static/media/md1.bba83276d79b5bf283a3.jpg",
+      "file": "md1.bba83276d79b5bf283a3.jpg",
+      "bytes": 142095
+    },
+    {
+      "url": "https://snowfield-ae7a2.web.app/static/media/md2.f1e381420a85fcf1bea7.jpg",
+      "file": "md2.f1e381420a85fcf1bea7.jpg",
+      "bytes": 81009
+    },
+    {
+      "url": "https://snowfield-ae7a2.web.app/static/media/md3.ce7c141edec0f5986d6a.jpg",
+      "file": "md3.ce7c141edec0f5986d6a.jpg",
+      "bytes": 58797
+    },
+    {
+      "url": "https://snowfield-ae7a2.web.app/static/media/md4.90bffc0c0b230968877a.png",
+      "file": "md4.90bffc0c0b230968877a.png",
+      "bytes": 1381221
+    },
+    {
+      "url": "https://snowfield-ae7a2.web.app/static/media/md5.c7331fc4bcd8d9c700ef.jpg",
+      "file": "md5.c7331fc4bcd8d9c700ef.jpg",
+      "bytes": 80452
+    },
+    {
+      "url": "https://snowfield-ae7a2.web.app/static/media/md6.121e03c9d168e345d7e5.png",
+      "file": "md6.121e03c9d168e345d7e5.png",
+      "bytes": 1396115
+    },
+    {
+      "url": "https://snowfield-ae7a2.web.app/static/media/md7.3ff850aecba2f22ddc5c.png",
+      "file": "md7.3ff850aecba2f22ddc5c.png",
+      "bytes": 1896640
+    },
+    {
+      "url": "https://snowfield-ae7a2.web.app/static/media/md8.c2386f16c95bad5b66f0.jpg",
+      "file": "md8.c2386f16c95bad5b66f0.jpg",
+      "bytes": 61104
+    },
+    {
+      "url": "https://snowfield-ae7a2.web.app/static/media/md11.13b8f3f5fd877b01c77e.jpg",
+      "file": "md11.13b8f3f5fd877b01c77e.jpg",
+      "bytes": 83146
+    },
+    {
+      "url": "https://snowfield-ae7a2.web.app/static/media/back.7e4219e680f8d24ff743.jpg",
+      "file": "back.7e4219e680f8d24ff743.jpg",
+      "bytes": 303054
+    }
+  ],
+  "slideImages": [
+    {
+      "slide": 1,
+      "src": "https://snowfield-ae7a2.web.app/static/media/wel.0f376159539b4e577eac.jpg",
+      "alt": "First slide"
+    },
+    {
+      "slide": 2,
+      "src": "https://snowfield-ae7a2.web.app/static/media/ame.3c0b19963a4f0ed0ed93.jpg",
+      "alt": "Second slide"
+    },
+    {
+      "slide": 3,
+      "src": "https://snowfield-ae7a2.web.app/static/media/lav.7d4c2459ff5cc7ec9d37.jpg",
+      "alt": "Third slide"
+    }
+  ],
+  "categories": [
+    {
+      "index": 0,
+      "category": "FAMILY PIZZA",
+      "urlAfterClick": "https://snowfield-ae7a2.web.app/familypizza",
+      "modalsCount": 0,
+      "tables": [],
+      "bodyText": "SNOW FIELD\n\n\n\n\n\n\nFAMILY PIZZA\nAmerican Chicken Pizza\n\nPrice: 350₹\n\nSnow field SPL chicken pizza\n\nPrice: 400₹\n\nBig Boy veg pizza.\n\nPrice: 320₹\n\nSnow field SPL Veg pizza\n\nPrice: 370₹\n\nSnow field SPL Egg pizza\n\nPrice: 350₹",
+      "images": [
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/logo.c6ef0211fc847acc10cd.png",
+          "alt": "Logo"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/fa1.543bd27105aeebdf3c73.jpg",
+          "alt": "American Chicken Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/fa2.7e3f54b1aea5255a7cc3.jpg",
+          "alt": "Snow field SPL chicken pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/fa3.eecba778cfaaf19ec6aa.jpg",
+          "alt": "Big Boy veg pizza."
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/fa4.c1a12cfbfd7ef7bbee1f.jpg",
+          "alt": "Snow field SPL Veg pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/fa5.7d5e3f1098f5b75dcb22.jpg",
+          "alt": "Snow field SPL Egg pizza"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "category": "SPECIAL PIZZA",
+      "urlAfterClick": "https://snowfield-ae7a2.web.app/specialpizza",
+      "modalsCount": 0,
+      "tables": [],
+      "bodyText": "SNOW FIELD\n\n\n\n\n\n\nSPECIAL PIZZA'S\nChicken Tikka Pizza\n\nPrice: 220₹\n\nBBQ Chicken Pizza\n\nPrice: 220₹\n\nTandoori Chicken Pizza\n\nPrice: 220₹\n\nMushroom Chicken Pizza\n\nPrice: 220₹\n\nOlives Chicken Pizza\n\nPrice: 220₹\n\nChicken Full house Pizza\n\nPrice: 280₹\n\nRed Peparik C Pizza\n\nPrice: 240₹\n\nItalian Chicken Pizza\n\nPrice: 270₹\n\nDouble Spicy Chicken Pizza\n\nPrice: 220₹\n\nMushroom Veg Pizza\n\nPrice: 200₹\n\nPanner Veg Tikka Pizza\n\nPrice: 200₹\n\nOlives Veg Pizza\n\nPrice: 200₹\n\nVeg Full house Pizza\n\nPrice: 250₹\n\nItalian Veg Pizza\n\nPrice: 250₹\n\nRed Paprika Veg Pizza\n\nPrice: 240₹",
+      "images": [
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/logo.c6ef0211fc847acc10cd.png",
+          "alt": "Logo"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sp1.a7e644d975ab9881c725.jpg",
+          "alt": "Chicken Tikka Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sp2.c3abfbc5a396ef63459d.jpg",
+          "alt": "BBQ Chicken Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sp3.875020ff48cffba029c9.jpg",
+          "alt": "Tandoori Chicken Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sp4.6bac8ddf178086436f65.jpg",
+          "alt": "Mushroom Chicken Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sp5.1570745d5db6ceac5c3d.jpg",
+          "alt": "Olives Chicken Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sp6.6ef09666bdc7dc10a8c3.jpg",
+          "alt": "Chicken Full house Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sp7.3b67ea572452a5db5816.jpg",
+          "alt": "Red Peparik C Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sp8.70ffbf8a5eb2777286f1.jpg",
+          "alt": "Italian Chicken Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sp1.a7e644d975ab9881c725.jpg",
+          "alt": "Double Spicy Chicken Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sp10.c05acdf7733e5541e7e9.jpg",
+          "alt": "Mushroom Veg Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sp11.a66e458f41fde921fa70.jpg",
+          "alt": "Panner Veg Tikka Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sp12.4708e309b28ef484fd67.jpg",
+          "alt": "Olives Veg Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sp13.ce3ce4244bcf0de6ad6d.jpg",
+          "alt": "Veg Full house Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sp14.b5536623d3e063495323.jpg",
+          "alt": "Italian Veg Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sp15.3ef849ae48ce355686b4.jpg",
+          "alt": "Red Paprika Veg Pizza"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "category": "PIZZA",
+      "urlAfterClick": "https://snowfield-ae7a2.web.app/pizza",
+      "modalsCount": 0,
+      "tables": [],
+      "bodyText": "SNOW FIELD\n\n\n\n\n\n\nNON-VEG PIZZA\nChicken Cheese Pizza\n\nPrice: 160₹\n\nKaju Chicken Pizza\n\nPrice: 190₹\n\nSpicy Chicken Pizza\n\nPrice: 170₹\n\nCorn Chicken Pizza\n\nPrice: 190₹\n\nButter Chicken Pizza\n\nPrice: 170₹\n\nRed C Flakes C Pizza\n\nPrice: 180₹\n\nPaneer Chicken Pizza\n\nPrice: 190₹\n\nChilli Chicken Pizza\n\nPrice: 170₹\n\nSpecial Chicken Pizza\n\nPrice: 220₹\n\n\n\nVEG PIZZA\n\n\nVeg Cheese Pizza\n\nPrice: 150₹\n\nKaju Veg Pizza\n\nPrice: 180₹\n\nSpicy Veg Pizza\n\nPrice: 160₹\n\nCorn Veg Pizza\n\nPrice: 180₹\n\nButter Veg Pizza\n\nPrice: 160₹\n\nChilli Veg Pizza\n\nPrice: 160₹\n\nSpecial Veg Pizza\n\nPrice: 190₹\n\nCapsicum Veg Pizza\n\nPrice: 160₹\n\nRed Chilli Veg Pizza\n\nPrice: 170₹",
+      "images": [
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/logo.c6ef0211fc847acc10cd.png",
+          "alt": "Logo"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi1.7dab8258bad0d2cc392f.jpg",
+          "alt": "Chicken Cheese Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi2.3b67ea572452a5db5816.jpg",
+          "alt": "Kaju Chicken Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi3.3f7e427957b2710bb30d.jpg",
+          "alt": "Spicy Chicken Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi4.eeb2b1481f424d608ea9.jpg",
+          "alt": "Corn Chicken Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi5.5a9080a9293215e504cd.jpg",
+          "alt": "Butter Chicken Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi6.46b9cff70dadcf6e29a5.jpg",
+          "alt": "Red C Flakes C Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi7.347cda70b2e5c78834b5.jpg",
+          "alt": "Paneer Chicken Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi8.51d15fe99eeb7ec3bfbd.jpg",
+          "alt": "Chilli Chicken Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi9.626789174e98f2f9f4e6.jpg",
+          "alt": "Special Chicken Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi10.e7c6c9f90ef31c5198fd.jpg",
+          "alt": "Veg Cheese Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi11.7664dde06b3705071d81.png",
+          "alt": "Kaju Veg Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi12.ee6a17c6e5d8a45986f9.jpg",
+          "alt": "Spicy Veg Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi13.a16f02b5cc983d044799.jpg",
+          "alt": "Corn Veg Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi14.b7a3a00a815cdffc41b1.jpg",
+          "alt": "Butter Veg Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi15.6617f15d2e7624b5171e.jpg",
+          "alt": "Chilli Veg Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi16.77049a490d030af15202.jpg",
+          "alt": "Special Veg Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi17.560e9fc1eb9962582a93.jpg",
+          "alt": "Capsicum Veg Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/pi18.a9ae07ede6e4b620d5a9.jpg",
+          "alt": "Red Chilli Veg Pizza"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "category": "ICE CREAMS",
+      "urlAfterClick": "https://snowfield-ae7a2.web.app/importspecial",
+      "modalsCount": 0,
+      "tables": [],
+      "bodyText": "SNOW FIELD\n\n\n\n\n\n\nSINGLE FLAVOUR\nVanilla\n\nPrice: ₹70\n\nChocolate\n\nPrice: ₹80\n\nStrawberry\n\nPrice: ₹80\n\nMango\n\nPrice: ₹80\n\nItalian Delight\n\nPrice: ₹80\n\nButter Scotch\n\nPrice: ₹80\n\nPista Green\n\nPrice: ₹80\n\nOrange\n\nPrice: ₹80\n\nKulfi\n\nPrice: ₹80\n\nBlack Current\n\nPrice: ₹90\n\n\n\nSPECIAL FLAVOUR\n\n\nDry Nuts SPL\n\nPrice: ₹150\n\nBadam House\n\nPrice: ₹150\n\nHoney Almond\n\nPrice: ₹150\n\n5 in 1\n\nPrice: ₹150\n\nRoyal Temptation\n\nPrice: ₹140\n\nTeenage Crage\n\nPrice: ₹140\n\nDouble Sunday\n\nPrice: ₹140\n\nTitanic\n\nPrice: ₹140\n\nLight House\n\nPrice: ₹150\n\nSPL Family Bowl\n\nPrice: ₹450\n\nSPL Fruit Salad\n\nPrice: ₹100",
+      "images": [
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/logo.c6ef0211fc847acc10cd.png",
+          "alt": "Logo"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/si1.f5a473bbb89c7b3ba8b2.jpg",
+          "alt": "Vanilla"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/si2.3fdcff52e0102d198fcc.jpg",
+          "alt": "Chocolate"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/si3.9b14ac81c1dde48dd518.jpg",
+          "alt": "Strawberry"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/si4.fc67a1655e98c13c9c6c.jpg",
+          "alt": "Mango"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/si5.90d598fa1730f84859b7.jpg",
+          "alt": "Italian Delight"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/si6.dbc41eaec420b81501c1.jpg",
+          "alt": "Butter Scotch"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/si7.16bcc0616c5e50773f2f.jpg",
+          "alt": "Pista Green"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/si8.9ac880998b3bde9be6e0.jpg",
+          "alt": "Orange"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/si9.b97de9dabde8b7a174dc.jpg",
+          "alt": "Kulfi"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/si10.b8cc5887f77a7218c180.jpg",
+          "alt": "Black Current"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/i1.80ce1aa8c6bd4ac4a566.jpg",
+          "alt": "Dry Nuts SPL"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/i2.c6dce3ef01c521c69648.jpg",
+          "alt": "Badam House"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/i3.ada1147006cdf3e17b29.jpg",
+          "alt": "Honey Almond"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/i4.83f747083077ccbcb8ad.jpg",
+          "alt": "5 in 1"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/i5.28d153b8ddd1de57f59e.jpg",
+          "alt": "Royal Temptation"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/i6.642c6427af2764d78bc5.jpg",
+          "alt": "Teenage Crage"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/i7.603e76cae67cb848509b.jpg",
+          "alt": "Double Sunday"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/i8.526a18f75e6550442bce.jpg",
+          "alt": "Titanic"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/i9.b4bcb84fe3a0a6c28148.jpg",
+          "alt": "Light House"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/i10.d99cc71c73f796e776b5.jpg",
+          "alt": "SPL Family Bowl"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/i11.f19b1044f55ba549e105.jpg",
+          "alt": "SPL Fruit Salad"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "category": "MILK & THICK SHAKES",
+      "urlAfterClick": "https://snowfield-ae7a2.web.app/milkshake",
+      "modalsCount": 0,
+      "tables": [],
+      "bodyText": "SNOW FIELD\n\n\n\n\n\n\nMILK SHAKES\nVanilla\n\nPrice: ₹90\n\nChocolate\n\nPrice: ₹100\n\nStrawberry\n\nPrice: ₹100\n\nMango\n\nPrice: ₹100\n\nRich Chocolate\n\nPrice: ₹120\n\nButter Scotch\n\nPrice: ₹100\n\nPista Green\n\nPrice: ₹100\n\nCold Coffee\n\nPrice: ₹100\n\n\n\nTHICK SHAKES\n\n\nOrio Thick Shake\n\nPrice: ₹150\n\nDry Nut Thick Shake\n\nPrice: ₹180\n\nKit-Kat Thick Shake\n\nPrice: ₹160\n\nChocolate Thick Shake\n\nPrice: ₹160",
+      "images": [
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/logo.c6ef0211fc847acc10cd.png",
+          "alt": "Logo"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/ms1.156f4a5db8e6a9c5edc3.jpg",
+          "alt": "Vanilla"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/ms2.a1e4dab6beb23c97c7f0.jpg",
+          "alt": "Chocolate"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/ms3.fd450e80e5ab0669845b.jpg",
+          "alt": "Strawberry"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/ms4.9bd57e45bd581d99cbad.jpg",
+          "alt": "Mango"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/ms5.34456f41bdb4564e7fe0.jpg",
+          "alt": "Rich Chocolate"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/ms6.37e7296fb485c7946c68.jpg",
+          "alt": " Butter Scotch"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/ms6.37e7296fb485c7946c68.jpg",
+          "alt": "Pista Green"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/ms8.b0e00c0c30af6f288edd.jpg",
+          "alt": "Cold Coffee"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/th1.e40b4bd7eb32307308cb.jpg",
+          "alt": "Orio Thick Shake"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/th2.1348aae3d61ab20ef5fd.jpg",
+          "alt": "Dry Nut Thick Shake"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/th3.dc06d8ccc968955f6bab.jpg",
+          "alt": "Kit-Kat Thick Shake "
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/th4.b83a3e94b2d2ea5d3bee.jpg",
+          "alt": "Chocolate Thick Shake"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "category": "HOT DOGS & QUICK BITES",
+      "urlAfterClick": "https://snowfield-ae7a2.web.app/hotdogs",
+      "modalsCount": 0,
+      "tables": [],
+      "bodyText": "SNOW FIELD\n\n\n\n\n\n\nHOT DOGS\nChicken Panner Hot Dogs\n\nPrice: ₹100\n\nChicken Cheese Hot Dogs\n\nPrice: ₹90\n\nChicken Butter Hot Dogs\n\nPrice: ₹100\n\nChicken Chilli Hot Dogs\n\nPrice: ₹100\n\nChicken Spicy Hot Dogs\n\nPrice: ₹100\n\nVeg Spicy Hot Dogs\n\nPrice: ₹100\n\nVeg Panner Hot Dogs\n\nPrice: ₹90\n\nVeg Butter Hot Dogs\n\nPrice: ₹90\n\nVeg Tomato Hot Dogs\n\nPrice: ₹100\n\nVeg Cheese Hot Dogs\n\nPrice: ₹100\n\n\n\nQUICK BITES\n\n\nChicken Pops (12 Pcs)s\n\nPrice: ₹120\n\nChicken Spicy Nuggets (06 Pcs)\n\nPrice: ₹130\n\nChicken Fingers (05 Pcs)\n\nPrice: ₹120\n\nChicken wings (04 Pcs)\n\nPrice: ₹180\n\nChicken Cutlet (02 pcs)\n\nPrice: ₹130\n\nVeg Pop's (12 Pcs)\n\nPrice: ₹80\n\nVeg Fingers (4 Pcs)\n\nPrice: ₹80\n\nVeg Smilies (5 Pcs)\n\nPrice: ₹80\n\nVeg Cutlet (2 Pcs)\n\nPrice: ₹90\n\nAloo Tikki's (4 Pcs)\n\nPrice: ₹80",
+      "images": [
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/logo.c6ef0211fc847acc10cd.png",
+          "alt": "Logo"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/chicken%20paneer%20hot%20dog.d421a0d6ddcd37ef3cbd.jpg",
+          "alt": "Chicken Panner Hot Dogs"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/chicken%20cheese%20hot%20dog.31349df790015cd88c37.jpg",
+          "alt": "Chicken Cheese Hot Dogs"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/chicken%20butter%20hot%20dog.5a587b857d56352dc42f.jpg",
+          "alt": "Chicken Butter Hot Dogs"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/chicken%20chilli%20hot%20dog.5a02c229297212cbe5e9.png",
+          "alt": "Chicken Chilli Hot Dogs"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/chicken%20spicy%20hot%20dog.1a55e12b85710139df3c.png",
+          "alt": "Chicken Spicy Hot Dogs"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/veg%20spicy%20hot%20dog.60438e636f6ae441e4f1.webp",
+          "alt": "Veg Spicy Hot Dogs"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/veg%20paneer%20hot%20dog.95b51259380e54efad16.png",
+          "alt": "Veg Panner Hot Dogs"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/veg%20butter%20hot%20dog.fec2061d9c037f805ab7.jpg",
+          "alt": "Veg Butter Hot Dogs"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/veg%20tamato%20hot%20dog.7cb360ba0b5d9201b2dd.jpg",
+          "alt": "Veg Tomato Hot Dogs"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/veg%20cheese%20hot%20dog.61048c861b2f11595b1a.jpg",
+          "alt": "Veg Cheese Hot Dogs"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/chicken%20pops.212be1d65ac513f999f5.jpg",
+          "alt": "Chicken Pops (12 Pcs)s"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/chicken%20nuggets.9ceadf6b2889bcaf3e61.jpg",
+          "alt": "Chicken Spicy Nuggets (06 Pcs)"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/chicken%20fingurs.87f47562abf8228ccce2.jpg",
+          "alt": "Chicken Fingers (05 Pcs)"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/chicken%20wings.8c5cbc45ddf19a682f46.jpg",
+          "alt": "Chicken wings (04 Pcs)"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/chicken%20cutlet.28931c3a8db44e3d0fe4.jpg",
+          "alt": "Chicken Cutlet (02 pcs)"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/veg%20pops.4ca6f09b23ebd59cd616.jpg",
+          "alt": "Veg Pop's (12 Pcs)"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/veg%20fingurs.2eb992df30ac380a7eaa.jpg",
+          "alt": "Veg Fingers (4 Pcs)"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/veg%20smiles.aefea240ea296898936f.jpg",
+          "alt": "Veg Smilies (5 Pcs)"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/veg%20cutlet.e68362403f746de6d431.png",
+          "alt": "Veg Cutlet (2 Pcs)"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/aloo%20tikkis.4a5298153ccc69975cad.jpg",
+          "alt": "Aloo Tikki's (4 Pcs)"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "category": "BURGER'S & FRENCH FRIES",
+      "urlAfterClick": "https://snowfield-ae7a2.web.app/french",
+      "modalsCount": 0,
+      "tables": [],
+      "bodyText": "SNOW FIELD\n\n\n\n\n\n\n\nFRENCH FRIES\n\nSalted French Fries\n\nPrice: ₹80\n\nSpicy French Fries\n\nPrice: ₹90\n\nPeri Peri French Fries\n\nPrice: ₹100\n\nCheesy French Fries\n\nPrice: ₹150\n\n\n\n\nNON-VEG BURGERS\n\n\n\nChicken Cheese Burger\n\nPrice: ₹90\n\nPanner Tikka Chicken Burger\n\nPrice: ₹130\n\nChicken Chilli Burger\n\nPrice: ₹100\n\nButter Chicken Burger\n\nPrice: ₹100\n\nCrunchy Chicken Burger\n\nPrice: ₹130\n\nSpl Chicken Burger\n\nPrice: ₹120\n\n\n\n\nVEG - BURGERS\n\n\n\nVeg Cheese Burger\n\nPrice: ₹90\n\nPaneer Tikka Veg Burger\n\nPrice: ₹130\n\nButter Veg Burger\n\nPrice: ₹100\n\nVeg Chilli Burger\n\nPrice: 100\n\nSpl Veg Burger\n\nPrice: 120",
+      "images": [
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/logo.c6ef0211fc847acc10cd.png",
+          "alt": "Logo"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sf1.9cb8ab92fe6a52bda6e3.jpg",
+          "alt": "Salted French Fries"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sf2.7b01cf1e0defdb1e6e1b.jpg",
+          "alt": "Spicy French Fries "
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sf3.e9236334c2c02a8a7fe1.jpg",
+          "alt": "Peri Peri French Fries"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sf4.5620cd13124d252ee6e8.jpg",
+          "alt": "Cheesy French Fries"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sf5.83fc4d4d5fb8f0bc4f93.jpg",
+          "alt": "Chicken Cheese Burger"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sf6.ddeb4fb1c0befc06dd1f.jpg",
+          "alt": "Panner Tikka Chicken Burger"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sf7.2a82ccf297a125708d7c.jpg",
+          "alt": "Chicken Chilli Burger"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sf8.b5e6646044b6e3d0702e.jpg",
+          "alt": "Butter Chicken Burger"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sf9.bd28dd8a9a98d69767fc.jpg",
+          "alt": "Crunchy Chicken Burger"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/sf10.aeb582af55b847718300.jpg",
+          "alt": "Spl Chicken Burger"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/vb1.bb11a3b6ada5634e42e6.jpg",
+          "alt": "Veg Cheese Burger"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/vb2.ddeb4fb1c0befc06dd1f.jpg",
+          "alt": "Paneer Tikka Veg Burger"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/vb3.8e967d7102bc90b99f2a.jpg",
+          "alt": "Butter Veg Burger"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/vb4.677039018d0491afd6f5.jpg",
+          "alt": "Veg Chilli Burger"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/vb5.051321361341bb4e25d8.jpg",
+          "alt": "Spl Veg Burger"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "category": "FRANKIES & SANDWITCH",
+      "urlAfterClick": "https://snowfield-ae7a2.web.app/sand",
+      "modalsCount": 0,
+      "tables": [],
+      "bodyText": "SNOW FIELD\n\n\n\n\n\n\nSANDWICH\nGrill Chicken Sandwitch\n\nPrice: ₹120\n\nSPL Chicken Sandwitch\n\nPrice: ₹150\n\nGrill Veg Sandwitch\n\nPrice: ₹100\n\nSPL Veg Sandwitch\n\nPrice: ₹140\n\n\n\nNON-VEG FRANKIE'S\n\n\nChicken Cheese Frankie\n\nPrice: ₹80\n\nChicken Butter Frankie\n\nPrice: ₹90\n\nChicken Panner Frankie\n\nPrice: ₹90\n\nChicken Corn Frankie\n\nPrice: ₹90\n\nSPL Chicken Frankie\n\nPrice: ₹100\n\n\n\nVEG FRANKIE\n\n\nVeg Cheese Frankie\n\nPrice: ₹70\n\nVeg Butter Frankie\n\nPrice: ₹90\n\nVeg Panner Frankie\n\nPrice: ₹90\n\nVeg Corn Frankie\n\nPrice: ₹90\n\nSPL Veg Frankie\n\nPrice: ₹100",
+      "images": [
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/logo.c6ef0211fc847acc10cd.png",
+          "alt": "Logo"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/san1.5930439534ad8e0460b9.jpg",
+          "alt": "Grill Chicken Sandwitch"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/san2.225db74c8037deb03a68.jpg",
+          "alt": "SPL Chicken Sandwitch "
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/san3.ba5285251551a1a45ba4.jpg",
+          "alt": "Grill Veg Sandwitch"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/san4.b893d4185d892e835058.jpg",
+          "alt": " SPL Veg Sandwitch"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/fan1.d37c2bc7bbf3ed3a61ea.jpg",
+          "alt": " Chicken Cheese Frankie"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/fan2.b54ee3b8ee6acb133da1.jpg",
+          "alt": "Chicken Butter Frankie"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/fan3.7aba063988dc87a55011.jpg",
+          "alt": " Chicken Panner Frankie"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/fan4.d20168d925022805d473.jpg",
+          "alt": "Chicken Corn Frankie"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/fan5.56bb997242231ed663a9.jpg",
+          "alt": "SPL Chicken Frankie"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/Vf.3f6573eecef3bc8c8cd9.jpg",
+          "alt": " Veg Cheese Frankie"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/vf1.337a4f35cca2554f04cf.jpg",
+          "alt": "Veg Butter Frankie"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/vf3.689103c7bdecb9f41370.jpg",
+          "alt": " Veg Panner Frankie"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/vf4.31892b9f0a60ec3afc40.jpg",
+          "alt": "Veg Corn Frankie"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/vf5.ff14abce176d89626733.jpg",
+          "alt": "SPL Veg Frankie"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "category": "TACO'S & LAVA CAKES'S",
+      "urlAfterClick": "https://snowfield-ae7a2.web.app/toco",
+      "modalsCount": 0,
+      "tables": [],
+      "bodyText": "SNOW FIELD\n\n\n\n\n\n\nTOCO'S\nSPL Chicken TOCO\n\nPrice: ₹130\n\nSPL Veg TOCO\n\nPrice: ₹100\n\nSPL Egg TOCO\n\nPrice: ₹120\n\n\n\nLAVA CAKE'S\n\n\nLava Cake with Ice-cream\n\nPrice: ₹160\n\nLava Cake with Hot Chocolate\n\nPrice: ₹180\n\nSPL Lava Cake\n\nPrice: ₹200",
+      "images": [
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/logo.c6ef0211fc847acc10cd.png",
+          "alt": "Logo"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/ta1.b063cfd91b13864e5eb8.jpg",
+          "alt": "SPL Chicken TOCO"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/ta2.e710a4b8e7b0c0b55b2a.jpg",
+          "alt": "SPL Veg TOCO"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/ta3.a4d73338afdc624b4e4e.jpg",
+          "alt": "SPL Egg TOCO"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/ta4.effeafeebdf366f5a979.jpg",
+          "alt": " Lava Cake with Ice-cream"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/ta5.0492c2b015336ff46be8.jpg",
+          "alt": "Lava Cake with Hot Chocolate"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/ta6.561a81718d9e010d7cc2.jpg",
+          "alt": "SPL Lava Cake"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "category": "MOJITO'S & SODA'S",
+      "urlAfterClick": "https://snowfield-ae7a2.web.app/mojosoda",
+      "modalsCount": 0,
+      "tables": [],
+      "bodyText": "SNOW FIELD\n\n\n\n\n\n\nMOJITO'S\nBlue Virgin Mojito\n\nPrice: ₹120\n\nMint & Lime Mojito\n\nPrice: ₹120\n\nWater Melon Mojito\n\nPrice: ₹120\n\nMasala & Jeera Mojito\n\nPrice: ₹120\n\n\n\nSODA'S\n\n\nSalt & Soda\n\nPrice: ₹80\n\nSweet Lassi\n\nPrice: ₹80",
+      "images": [
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/logo.c6ef0211fc847acc10cd.png",
+          "alt": "Logo"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/mo1.3ef3caaa467d54f8e2b4.jpg",
+          "alt": "Blue Virgin Mojito"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/mo2.69e48e6fcd4a96b027ce.jpg",
+          "alt": "Mint & Lime Mojito"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/mo3.dc1e1fafcff1f1091d3e.jpg",
+          "alt": "Water Melon Mojito"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/mo4.b084a670c63775a59a3a.jpg",
+          "alt": "Masala & Jeera Mojito"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/mo5.3cc7b778ba24ac8677b0.jpg",
+          "alt": "Salt & Soda"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/mo6.322e22225b42c4556868.jpg",
+          "alt": "Sweet Lassi"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "category": "EGG ITEMS & MOMO'S",
+      "urlAfterClick": "https://snowfield-ae7a2.web.app/egg",
+      "modalsCount": 0,
+      "tables": [],
+      "bodyText": "SNOW FIELD\n\n\n\n\n\n\n\nEGG ITEMS\n\nEgg Pizza\n\nPrice: 180₹\n\nEgg Sandwitch\n\nPrice: 140₹\n\nEgg Burger\n\nPrice: 130₹\n\nEgg Hot Dog\n\nPrice: 140₹\n\nEgg Frankie\n\nPrice: 130₹\n\n\n\n\nEGG ITEMS\n\n\n\nFried Veg Momos (6)\n\nPrice: 150₹\n\nFried Chicken Momos (6)\n\nPrice: 160₹",
+      "images": [
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/logo.c6ef0211fc847acc10cd.png",
+          "alt": "Logo"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/eg1.08c128edc75060ca269a.jpg",
+          "alt": "Egg Pizza"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/eg2.bcd20c3d7ef33ec4de52.jpg",
+          "alt": "Egg Sandwitch"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/eg3.923af733bf6b1d1873c2.jpg",
+          "alt": "Egg Burger"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/eg4.db3ef5f6d9f3c76a6285.jpg",
+          "alt": "Egg Hot Dog"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/eg5.a73ff05f66713131e0a9.jpg",
+          "alt": "Egg Frankie"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/Moms.b24104b6c0a172f61a7d.jpg",
+          "alt": "Fried Veg Momos (6)"
+        },
+        {
+          "src": "https://snowfield-ae7a2.web.app/static/media/Momo1.40081d1c665377733da2.jpg",
+          "alt": "Fried Chicken Momos (6)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Snow Field Pizza Point — Kurnool",
+  "short_name": "Snow Field",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#FBF7F0",
+  "theme_color": "#B83B22",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/images/brand/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

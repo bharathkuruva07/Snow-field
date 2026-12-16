@@ -1,0 +1,1267 @@
+{
+  "venue_name": "Snow Field Pizza Point",
+  "short_name": "SNOW FIELD",
+  "source_url": "https://snowfield-ae7a2.web.app/",
+  "extracted_at": "2026-12-15T17:07:59.352Z",
+  "tagline": "22 Years of Handcrafted Pizzas, Shakes & Ice Creams in Kurnool — Since 2004",
+  "welcome_copy": "Welcome to SNOW FIELD, where every slice is a masterpiece! Enjoy handcrafted pizzas made with fresh, flavorful ingredients, served with a side of warmth and great vibes. Whether it's a casual bite or a feast with friends, we make every meal unforgettable!",
+  "featured_slide_items": [
+    {
+      "name": "American Chicken Pizza",
+      "price_inr": 350,
+      "description": "American Chicken Pizza is a delicious, bold-flavored treat that combines tender, juicy chicken with a perfectly baked crust. Typically topped with a rich tomato sauce, a generous layer of melted mozzarella cheese, and seasoned chicken pieces, this pizza delivers a hearty, satisfying bite. Some variations include smoky barbecue sauce, crispy bacon, or a sprinkle of herbs for an extra kick of flavor. Whether classic or loaded with toppings, it's a must-try for pizza lovers!"
+    },
+    {
+      "name": "Lava Cake with Ice-Cream",
+      "price_inr": 160,
+      "description": "Lava Cake with Ice Cream is the ultimate dessert indulgence! This rich, chocolatey delight features a warm, gooey molten center that oozes out with every bite. Paired with a scoop of creamy, cold ice cream, it creates a perfect balance of intense chocolate flavor and refreshing sweetness. Whether drizzled with chocolate syrup or topped with fresh berries, it's a must-try treat for any dessert lover!"
+    }
+  ],
+  "contact": {
+    "whatsapp_digits": "919700880266",
+    "call_phone": "+91 97008 80266",
+    "alt_phone": "+91 80198 80266",
+    "email": null,
+    "instagram": null,
+    "note": "Phone variations exist across platforms; primary listed number +91 97008 80266 used for demo WhatsApp ordering."
+  },
+  "location": {
+    "address": "Shop No. 13 & 14, First Floor, U-Con Plaza (U Can Plaza), Park Road, Kurnool, Andhra Pradesh 518001, India",
+    "short_address": "Shop 13 & 14, 1st Floor, U-Con Plaza, Park Rd, Kurnool",
+    "city": "Kurnool",
+    "state": "Andhra Pradesh",
+    "postal_code": "518001",
+    "maps_query": "https://www.google.com/maps/search/?api=1&query=Snow+Field+Pizza+Point+U+Con+Plaza+Park+Road+Kurnool"
+  },
+  "hours": [
+    {
+      "days": "Monday – Sunday",
+      "time": "11:00 AM – 10:00 PM"
+    }
+  ],
+  "menu_summary": {
+    "categories_count": 11,
+    "total_items": 139
+  },
+  "menu": [
+    {
+      "category": "FAMILY PIZZA",
+      "route": "/familypizza",
+      "subcategories": [
+        {
+          "subcategory": "FAMILY PIZZA",
+          "items": [
+            {
+              "name": "American Chicken Pizza",
+              "price_inr": 350,
+              "price_display": "₹350",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/fa1.543bd27105aeebdf3c73.jpg"
+            },
+            {
+              "name": "Snow field SPL chicken pizza",
+              "price_inr": 400,
+              "price_display": "₹400",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/fa2.7e3f54b1aea5255a7cc3.jpg"
+            },
+            {
+              "name": "Big Boy veg pizza.",
+              "price_inr": 320,
+              "price_display": "₹320",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/fa3.eecba778cfaaf19ec6aa.jpg"
+            },
+            {
+              "name": "Snow field SPL Veg pizza",
+              "price_inr": 370,
+              "price_display": "₹370",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/fa4.c1a12cfbfd7ef7bbee1f.jpg"
+            },
+            {
+              "name": "Snow field SPL Egg pizza",
+              "price_inr": 350,
+              "price_display": "₹350",
+              "dietary": "egg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/fa5.7d5e3f1098f5b75dcb22.jpg"
+            }
+          ]
+        }
+      ],
+      "item_count": 5
+    },
+    {
+      "category": "SPECIAL PIZZA",
+      "route": "/specialpizza",
+      "subcategories": [
+        {
+          "subcategory": "SPECIAL PIZZA'S",
+          "items": [
+            {
+              "name": "Chicken Tikka Pizza",
+              "price_inr": 220,
+              "price_display": "₹220",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sp1.a7e644d975ab9881c725.jpg"
+            },
+            {
+              "name": "BBQ Chicken Pizza",
+              "price_inr": 220,
+              "price_display": "₹220",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sp2.c3abfbc5a396ef63459d.jpg"
+            },
+            {
+              "name": "Tandoori Chicken Pizza",
+              "price_inr": 220,
+              "price_display": "₹220",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sp3.875020ff48cffba029c9.jpg"
+            },
+            {
+              "name": "Mushroom Chicken Pizza",
+              "price_inr": 220,
+              "price_display": "₹220",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sp4.6bac8ddf178086436f65.jpg"
+            },
+            {
+              "name": "Olives Chicken Pizza",
+              "price_inr": 220,
+              "price_display": "₹220",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sp5.1570745d5db6ceac5c3d.jpg"
+            },
+            {
+              "name": "Chicken Full house Pizza",
+              "price_inr": 280,
+              "price_display": "₹280",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sp6.6ef09666bdc7dc10a8c3.jpg"
+            },
+            {
+              "name": "Red Peparik C Pizza",
+              "price_inr": 240,
+              "price_display": "₹240",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sp7.3b67ea572452a5db5816.jpg"
+            },
+            {
+              "name": "Italian Chicken Pizza",
+              "price_inr": 270,
+              "price_display": "₹270",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sp8.70ffbf8a5eb2777286f1.jpg"
+            },
+            {
+              "name": "Double Spicy Chicken Pizza",
+              "price_inr": 220,
+              "price_display": "₹220",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sp1.a7e644d975ab9881c725.jpg"
+            },
+            {
+              "name": "Mushroom Veg Pizza",
+              "price_inr": 200,
+              "price_display": "₹200",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sp10.c05acdf7733e5541e7e9.jpg"
+            },
+            {
+              "name": "Panner Veg Tikka Pizza",
+              "price_inr": 200,
+              "price_display": "₹200",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sp11.a66e458f41fde921fa70.jpg"
+            },
+            {
+              "name": "Olives Veg Pizza",
+              "price_inr": 200,
+              "price_display": "₹200",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sp12.4708e309b28ef484fd67.jpg"
+            },
+            {
+              "name": "Veg Full house Pizza",
+              "price_inr": 250,
+              "price_display": "₹250",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sp13.ce3ce4244bcf0de6ad6d.jpg"
+            },
+            {
+              "name": "Italian Veg Pizza",
+              "price_inr": 250,
+              "price_display": "₹250",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sp14.b5536623d3e063495323.jpg"
+            },
+            {
+              "name": "Red Paprika Veg Pizza",
+              "price_inr": 240,
+              "price_display": "₹240",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sp15.3ef849ae48ce355686b4.jpg"
+            }
+          ]
+        }
+      ],
+      "item_count": 15
+    },
+    {
+      "category": "PIZZA",
+      "route": "/pizza",
+      "subcategories": [
+        {
+          "subcategory": "NON-VEG PIZZA",
+          "items": [
+            {
+              "name": "Chicken Cheese Pizza",
+              "price_inr": 160,
+              "price_display": "₹160",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi1.7dab8258bad0d2cc392f.jpg",
+              "bestseller": true,
+              "bestseller_note": "2,200+ Swiggy ratings"
+            },
+            {
+              "name": "Kaju Chicken Pizza",
+              "price_inr": 190,
+              "price_display": "₹190",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi2.3b67ea572452a5db5816.jpg",
+              "bestseller": true,
+              "bestseller_note": "770 Swiggy ratings"
+            },
+            {
+              "name": "Spicy Chicken Pizza",
+              "price_inr": 170,
+              "price_display": "₹170",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi3.3f7e427957b2710bb30d.jpg",
+              "bestseller": true,
+              "bestseller_note": "668 Swiggy ratings"
+            },
+            {
+              "name": "Corn Chicken Pizza",
+              "price_inr": 190,
+              "price_display": "₹190",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi4.eeb2b1481f424d608ea9.jpg"
+            },
+            {
+              "name": "Butter Chicken Pizza",
+              "price_inr": 170,
+              "price_display": "₹170",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi5.5a9080a9293215e504cd.jpg",
+              "bestseller": true,
+              "bestseller_note": "210 Swiggy ratings"
+            },
+            {
+              "name": "Red C Flakes C Pizza",
+              "price_inr": 180,
+              "price_display": "₹180",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi6.46b9cff70dadcf6e29a5.jpg"
+            },
+            {
+              "name": "Paneer Chicken Pizza",
+              "price_inr": 190,
+              "price_display": "₹190",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi7.347cda70b2e5c78834b5.jpg"
+            },
+            {
+              "name": "Chilli Chicken Pizza",
+              "price_inr": 170,
+              "price_display": "₹170",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi8.51d15fe99eeb7ec3bfbd.jpg"
+            },
+            {
+              "name": "Special Chicken Pizza",
+              "price_inr": 220,
+              "price_display": "₹220",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi9.626789174e98f2f9f4e6.jpg",
+              "bestseller": true,
+              "bestseller_note": "357 Swiggy ratings"
+            }
+          ]
+        },
+        {
+          "subcategory": "VEG PIZZA",
+          "items": [
+            {
+              "name": "Veg Cheese Pizza",
+              "price_inr": 150,
+              "price_display": "₹150",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi10.e7c6c9f90ef31c5198fd.jpg",
+              "bestseller": true,
+              "bestseller_note": "783 Swiggy ratings"
+            },
+            {
+              "name": "Kaju Veg Pizza",
+              "price_inr": 180,
+              "price_display": "₹180",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi11.7664dde06b3705071d81.png",
+              "bestseller": true,
+              "bestseller_note": "475 Swiggy ratings"
+            },
+            {
+              "name": "Spicy Veg Pizza",
+              "price_inr": 160,
+              "price_display": "₹160",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi12.ee6a17c6e5d8a45986f9.jpg"
+            },
+            {
+              "name": "Corn Veg Pizza",
+              "price_inr": 180,
+              "price_display": "₹180",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi13.a16f02b5cc983d044799.jpg",
+              "bestseller": true,
+              "bestseller_note": "496 Swiggy ratings (American Corn Veg)"
+            },
+            {
+              "name": "Butter Veg Pizza",
+              "price_inr": 160,
+              "price_display": "₹160",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi14.b7a3a00a815cdffc41b1.jpg"
+            },
+            {
+              "name": "Chilli Veg Pizza",
+              "price_inr": 160,
+              "price_display": "₹160",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi15.6617f15d2e7624b5171e.jpg"
+            },
+            {
+              "name": "Special Veg Pizza",
+              "price_inr": 190,
+              "price_display": "₹190",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi16.77049a490d030af15202.jpg"
+            },
+            {
+              "name": "Capsicum Veg Pizza",
+              "price_inr": 160,
+              "price_display": "₹160",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi17.560e9fc1eb9962582a93.jpg"
+            },
+            {
+              "name": "Red Chilli Veg Pizza",
+              "price_inr": 170,
+              "price_display": "₹170",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/pi18.a9ae07ede6e4b620d5a9.jpg"
+            }
+          ]
+        }
+      ],
+      "item_count": 18
+    },
+    {
+      "category": "ICE CREAMS",
+      "route": "/importspecial",
+      "subcategories": [
+        {
+          "subcategory": "SINGLE FLAVOUR",
+          "items": [
+            {
+              "name": "Vanilla",
+              "price_inr": 70,
+              "price_display": "₹70",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/si1.f5a473bbb89c7b3ba8b2.jpg"
+            },
+            {
+              "name": "Chocolate",
+              "price_inr": 80,
+              "price_display": "₹80",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/si2.3fdcff52e0102d198fcc.jpg"
+            },
+            {
+              "name": "Strawberry",
+              "price_inr": 80,
+              "price_display": "₹80",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/si3.9b14ac81c1dde48dd518.jpg"
+            },
+            {
+              "name": "Mango",
+              "price_inr": 80,
+              "price_display": "₹80",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/si4.fc67a1655e98c13c9c6c.jpg"
+            },
+            {
+              "name": "Italian Delight",
+              "price_inr": 80,
+              "price_display": "₹80",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/si5.90d598fa1730f84859b7.jpg"
+            },
+            {
+              "name": "Butter Scotch",
+              "price_inr": 80,
+              "price_display": "₹80",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/si6.dbc41eaec420b81501c1.jpg"
+            },
+            {
+              "name": "Pista Green",
+              "price_inr": 80,
+              "price_display": "₹80",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/si7.16bcc0616c5e50773f2f.jpg"
+            },
+            {
+              "name": "Orange",
+              "price_inr": 80,
+              "price_display": "₹80",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/si8.9ac880998b3bde9be6e0.jpg"
+            },
+            {
+              "name": "Kulfi",
+              "price_inr": 80,
+              "price_display": "₹80",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/si9.b97de9dabde8b7a174dc.jpg"
+            },
+            {
+              "name": "Black Current",
+              "price_inr": 90,
+              "price_display": "₹90",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/si10.b8cc5887f77a7218c180.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "SPECIAL FLAVOUR",
+          "items": [
+            {
+              "name": "Dry Nuts SPL",
+              "price_inr": 150,
+              "price_display": "₹150",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/i1.80ce1aa8c6bd4ac4a566.jpg"
+            },
+            {
+              "name": "Badam House",
+              "price_inr": 150,
+              "price_display": "₹150",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/i2.c6dce3ef01c521c69648.jpg"
+            },
+            {
+              "name": "Honey Almond",
+              "price_inr": 150,
+              "price_display": "₹150",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/i3.ada1147006cdf3e17b29.jpg"
+            },
+            {
+              "name": "5 in 1",
+              "price_inr": 150,
+              "price_display": "₹150",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/i4.83f747083077ccbcb8ad.jpg"
+            },
+            {
+              "name": "Royal Temptation",
+              "price_inr": 140,
+              "price_display": "₹140",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/i5.28d153b8ddd1de57f59e.jpg"
+            },
+            {
+              "name": "Teenage Crage",
+              "price_inr": 140,
+              "price_display": "₹140",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/i6.642c6427af2764d78bc5.jpg"
+            },
+            {
+              "name": "Double Sunday",
+              "price_inr": 140,
+              "price_display": "₹140",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/i7.603e76cae67cb848509b.jpg"
+            },
+            {
+              "name": "Titanic",
+              "price_inr": 140,
+              "price_display": "₹140",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/i8.526a18f75e6550442bce.jpg"
+            },
+            {
+              "name": "Light House",
+              "price_inr": 150,
+              "price_display": "₹150",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/i9.b4bcb84fe3a0a6c28148.jpg"
+            },
+            {
+              "name": "SPL Family Bowl",
+              "price_inr": 450,
+              "price_display": "₹450",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/i10.d99cc71c73f796e776b5.jpg"
+            },
+            {
+              "name": "SPL Fruit Salad",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/i11.f19b1044f55ba549e105.jpg"
+            }
+          ]
+        }
+      ],
+      "item_count": 21
+    },
+    {
+      "category": "MILK & THICK SHAKES",
+      "route": "/milkshake",
+      "subcategories": [
+        {
+          "subcategory": "MILK SHAKES",
+          "items": [
+            {
+              "name": "Vanilla",
+              "price_inr": 90,
+              "price_display": "₹90",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/ms1.156f4a5db8e6a9c5edc3.jpg"
+            },
+            {
+              "name": "Chocolate",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/ms2.a1e4dab6beb23c97c7f0.jpg"
+            },
+            {
+              "name": "Strawberry",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/ms3.fd450e80e5ab0669845b.jpg"
+            },
+            {
+              "name": "Mango",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/ms4.9bd57e45bd581d99cbad.jpg"
+            },
+            {
+              "name": "Rich Chocolate",
+              "price_inr": 120,
+              "price_display": "₹120",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/ms5.34456f41bdb4564e7fe0.jpg"
+            },
+            {
+              "name": "Butter Scotch",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/ms6.37e7296fb485c7946c68.jpg"
+            },
+            {
+              "name": "Pista Green",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/ms6.37e7296fb485c7946c68.jpg"
+            },
+            {
+              "name": "Cold Coffee",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/ms8.b0e00c0c30af6f288edd.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "THICK SHAKES",
+          "items": [
+            {
+              "name": "Orio Thick Shake",
+              "price_inr": 150,
+              "price_display": "₹150",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/th1.e40b4bd7eb32307308cb.jpg"
+            },
+            {
+              "name": "Dry Nut Thick Shake",
+              "price_inr": 180,
+              "price_display": "₹180",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/th2.1348aae3d61ab20ef5fd.jpg"
+            },
+            {
+              "name": "Kit-Kat Thick Shake",
+              "price_inr": 160,
+              "price_display": "₹160",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/th3.dc06d8ccc968955f6bab.jpg"
+            },
+            {
+              "name": "Chocolate Thick Shake",
+              "price_inr": 160,
+              "price_display": "₹160",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/th4.b83a3e94b2d2ea5d3bee.jpg"
+            }
+          ]
+        }
+      ],
+      "item_count": 12
+    },
+    {
+      "category": "HOT DOGS & QUICK BITES",
+      "route": "/hotdogs",
+      "subcategories": [
+        {
+          "subcategory": "HOT DOGS",
+          "items": [
+            {
+              "name": "Chicken Panner Hot Dogs",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/chicken%20paneer%20hot%20dog.d421a0d6ddcd37ef3cbd.jpg"
+            },
+            {
+              "name": "Chicken Cheese Hot Dogs",
+              "price_inr": 90,
+              "price_display": "₹90",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/chicken%20cheese%20hot%20dog.31349df790015cd88c37.jpg"
+            },
+            {
+              "name": "Chicken Butter Hot Dogs",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/chicken%20butter%20hot%20dog.5a587b857d56352dc42f.jpg"
+            },
+            {
+              "name": "Chicken Chilli Hot Dogs",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/chicken%20chilli%20hot%20dog.5a02c229297212cbe5e9.png"
+            },
+            {
+              "name": "Chicken Spicy Hot Dogs",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/chicken%20spicy%20hot%20dog.1a55e12b85710139df3c.png"
+            },
+            {
+              "name": "Veg Spicy Hot Dogs",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/veg%20spicy%20hot%20dog.60438e636f6ae441e4f1.webp"
+            },
+            {
+              "name": "Veg Panner Hot Dogs",
+              "price_inr": 90,
+              "price_display": "₹90",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/veg%20paneer%20hot%20dog.95b51259380e54efad16.png"
+            },
+            {
+              "name": "Veg Butter Hot Dogs",
+              "price_inr": 90,
+              "price_display": "₹90",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/veg%20butter%20hot%20dog.fec2061d9c037f805ab7.jpg"
+            },
+            {
+              "name": "Veg Tomato Hot Dogs",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/veg%20tamato%20hot%20dog.7cb360ba0b5d9201b2dd.jpg"
+            },
+            {
+              "name": "Veg Cheese Hot Dogs",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/veg%20cheese%20hot%20dog.61048c861b2f11595b1a.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "QUICK BITES",
+          "items": [
+            {
+              "name": "Chicken Pops (12 Pcs)s",
+              "price_inr": 120,
+              "price_display": "₹120",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/chicken%20pops.212be1d65ac513f999f5.jpg"
+            },
+            {
+              "name": "Chicken Spicy Nuggets (06 Pcs)",
+              "price_inr": 130,
+              "price_display": "₹130",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/chicken%20nuggets.9ceadf6b2889bcaf3e61.jpg"
+            },
+            {
+              "name": "Chicken Fingers (05 Pcs)",
+              "price_inr": 120,
+              "price_display": "₹120",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/chicken%20fingurs.87f47562abf8228ccce2.jpg"
+            },
+            {
+              "name": "Chicken wings (04 Pcs)",
+              "price_inr": 180,
+              "price_display": "₹180",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/chicken%20wings.8c5cbc45ddf19a682f46.jpg"
+            },
+            {
+              "name": "Chicken Cutlet (02 pcs)",
+              "price_inr": 130,
+              "price_display": "₹130",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/chicken%20cutlet.28931c3a8db44e3d0fe4.jpg"
+            },
+            {
+              "name": "Veg Pop's (12 Pcs)",
+              "price_inr": 80,
+              "price_display": "₹80",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/veg%20pops.4ca6f09b23ebd59cd616.jpg"
+            },
+            {
+              "name": "Veg Fingers (4 Pcs)",
+              "price_inr": 80,
+              "price_display": "₹80",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/veg%20fingurs.2eb992df30ac380a7eaa.jpg"
+            },
+            {
+              "name": "Veg Smilies (5 Pcs)",
+              "price_inr": 80,
+              "price_display": "₹80",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/veg%20smiles.aefea240ea296898936f.jpg"
+            },
+            {
+              "name": "Veg Cutlet (2 Pcs)",
+              "price_inr": 90,
+              "price_display": "₹90",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/veg%20cutlet.e68362403f746de6d431.png"
+            },
+            {
+              "name": "Aloo Tikki's (4 Pcs)",
+              "price_inr": 80,
+              "price_display": "₹80",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/aloo%20tikkis.4a5298153ccc69975cad.jpg"
+            }
+          ]
+        }
+      ],
+      "item_count": 20
+    },
+    {
+      "category": "BURGER'S & FRENCH FRIES",
+      "route": "/french",
+      "subcategories": [
+        {
+          "subcategory": "FRENCH FRIES",
+          "items": [
+            {
+              "name": "Salted French Fries",
+              "price_inr": 80,
+              "price_display": "₹80",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sf1.9cb8ab92fe6a52bda6e3.jpg"
+            },
+            {
+              "name": "Spicy French Fries",
+              "price_inr": 90,
+              "price_display": "₹90",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sf2.7b01cf1e0defdb1e6e1b.jpg"
+            },
+            {
+              "name": "Peri Peri French Fries",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sf3.e9236334c2c02a8a7fe1.jpg"
+            },
+            {
+              "name": "Cheesy French Fries",
+              "price_inr": 150,
+              "price_display": "₹150",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sf4.5620cd13124d252ee6e8.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "NON-VEG BURGERS",
+          "items": [
+            {
+              "name": "Chicken Cheese Burger",
+              "price_inr": 90,
+              "price_display": "₹90",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sf5.83fc4d4d5fb8f0bc4f93.jpg"
+            },
+            {
+              "name": "Panner Tikka Chicken Burger",
+              "price_inr": 130,
+              "price_display": "₹130",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sf6.ddeb4fb1c0befc06dd1f.jpg"
+            },
+            {
+              "name": "Chicken Chilli Burger",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sf7.2a82ccf297a125708d7c.jpg"
+            },
+            {
+              "name": "Butter Chicken Burger",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sf8.b5e6646044b6e3d0702e.jpg"
+            },
+            {
+              "name": "Crunchy Chicken Burger",
+              "price_inr": 130,
+              "price_display": "₹130",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sf9.bd28dd8a9a98d69767fc.jpg"
+            },
+            {
+              "name": "Spl Chicken Burger",
+              "price_inr": 120,
+              "price_display": "₹120",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/sf10.aeb582af55b847718300.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "VEG - BURGERS",
+          "items": [
+            {
+              "name": "Veg Cheese Burger",
+              "price_inr": 90,
+              "price_display": "₹90",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/vb1.bb11a3b6ada5634e42e6.jpg"
+            },
+            {
+              "name": "Paneer Tikka Veg Burger",
+              "price_inr": 130,
+              "price_display": "₹130",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/vb2.ddeb4fb1c0befc06dd1f.jpg"
+            },
+            {
+              "name": "Butter Veg Burger",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/vb3.8e967d7102bc90b99f2a.jpg"
+            },
+            {
+              "name": "Veg Chilli Burger",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/vb4.677039018d0491afd6f5.jpg"
+            },
+            {
+              "name": "Spl Veg Burger",
+              "price_inr": 120,
+              "price_display": "₹120",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/vb5.051321361341bb4e25d8.jpg"
+            }
+          ]
+        }
+      ],
+      "item_count": 15
+    },
+    {
+      "category": "FRANKIES & SANDWITCH",
+      "route": "/sand",
+      "subcategories": [
+        {
+          "subcategory": "SANDWICH",
+          "items": [
+            {
+              "name": "Grill Chicken Sandwitch",
+              "price_inr": 120,
+              "price_display": "₹120",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/san1.5930439534ad8e0460b9.jpg"
+            },
+            {
+              "name": "SPL Chicken Sandwitch",
+              "price_inr": 150,
+              "price_display": "₹150",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/san2.225db74c8037deb03a68.jpg"
+            },
+            {
+              "name": "Grill Veg Sandwitch",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/san3.ba5285251551a1a45ba4.jpg"
+            },
+            {
+              "name": "SPL Veg Sandwitch",
+              "price_inr": 140,
+              "price_display": "₹140",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/san4.b893d4185d892e835058.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "NON-VEG FRANKIE'S",
+          "items": [
+            {
+              "name": "Chicken Cheese Frankie",
+              "price_inr": 80,
+              "price_display": "₹80",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/fan1.d37c2bc7bbf3ed3a61ea.jpg"
+            },
+            {
+              "name": "Chicken Butter Frankie",
+              "price_inr": 90,
+              "price_display": "₹90",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/fan2.b54ee3b8ee6acb133da1.jpg"
+            },
+            {
+              "name": "Chicken Panner Frankie",
+              "price_inr": 90,
+              "price_display": "₹90",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/fan3.7aba063988dc87a55011.jpg"
+            },
+            {
+              "name": "Chicken Corn Frankie",
+              "price_inr": 90,
+              "price_display": "₹90",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/fan4.d20168d925022805d473.jpg"
+            },
+            {
+              "name": "SPL Chicken Frankie",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/fan5.56bb997242231ed663a9.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "VEG FRANKIE",
+          "items": [
+            {
+              "name": "Veg Cheese Frankie",
+              "price_inr": 70,
+              "price_display": "₹70",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/Vf.3f6573eecef3bc8c8cd9.jpg"
+            },
+            {
+              "name": "Veg Butter Frankie",
+              "price_inr": 90,
+              "price_display": "₹90",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/vf1.337a4f35cca2554f04cf.jpg"
+            },
+            {
+              "name": "Veg Panner Frankie",
+              "price_inr": 90,
+              "price_display": "₹90",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/vf3.689103c7bdecb9f41370.jpg"
+            },
+            {
+              "name": "Veg Corn Frankie",
+              "price_inr": 90,
+              "price_display": "₹90",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/vf4.31892b9f0a60ec3afc40.jpg"
+            },
+            {
+              "name": "SPL Veg Frankie",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/vf5.ff14abce176d89626733.jpg"
+            }
+          ]
+        }
+      ],
+      "item_count": 14
+    },
+    {
+      "category": "TACO'S & LAVA CAKES'S",
+      "route": "/toco",
+      "subcategories": [
+        {
+          "subcategory": "TOCO'S",
+          "items": [
+            {
+              "name": "SPL Chicken TOCO",
+              "price_inr": 130,
+              "price_display": "₹130",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/ta1.b063cfd91b13864e5eb8.jpg"
+            },
+            {
+              "name": "SPL Veg TOCO",
+              "price_inr": 100,
+              "price_display": "₹100",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/ta2.e710a4b8e7b0c0b55b2a.jpg"
+            },
+            {
+              "name": "SPL Egg TOCO",
+              "price_inr": 120,
+              "price_display": "₹120",
+              "dietary": "egg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/ta3.a4d73338afdc624b4e4e.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "LAVA CAKE'S",
+          "items": [
+            {
+              "name": "Lava Cake with Ice-cream",
+              "price_inr": 160,
+              "price_display": "₹160",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/ta4.effeafeebdf366f5a979.jpg"
+            },
+            {
+              "name": "Lava Cake with Hot Chocolate",
+              "price_inr": 180,
+              "price_display": "₹180",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/ta5.0492c2b015336ff46be8.jpg"
+            },
+            {
+              "name": "SPL Lava Cake",
+              "price_inr": 200,
+              "price_display": "₹200",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/ta6.561a81718d9e010d7cc2.jpg"
+            }
+          ]
+        }
+      ],
+      "item_count": 6
+    },
+    {
+      "category": "MOJITO'S & SODA'S",
+      "route": "/mojosoda",
+      "subcategories": [
+        {
+          "subcategory": "MOJITO'S",
+          "items": [
+            {
+              "name": "Blue Virgin Mojito",
+              "price_inr": 120,
+              "price_display": "₹120",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/mo1.3ef3caaa467d54f8e2b4.jpg"
+            },
+            {
+              "name": "Mint & Lime Mojito",
+              "price_inr": 120,
+              "price_display": "₹120",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/mo2.69e48e6fcd4a96b027ce.jpg"
+            },
+            {
+              "name": "Water Melon Mojito",
+              "price_inr": 120,
+              "price_display": "₹120",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/mo3.dc1e1fafcff1f1091d3e.jpg"
+            },
+            {
+              "name": "Masala & Jeera Mojito",
+              "price_inr": 120,
+              "price_display": "₹120",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/mo4.b084a670c63775a59a3a.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "SODA'S",
+          "items": [
+            {
+              "name": "Salt & Soda",
+              "price_inr": 80,
+              "price_display": "₹80",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/mo5.3cc7b778ba24ac8677b0.jpg"
+            },
+            {
+              "name": "Sweet Lassi",
+              "price_inr": 80,
+              "price_display": "₹80",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/mo6.322e22225b42c4556868.jpg"
+            }
+          ]
+        }
+      ],
+      "item_count": 6
+    },
+    {
+      "category": "EGG ITEMS & MOMO'S",
+      "route": "/egg",
+      "subcategories": [
+        {
+          "subcategory": "EGG ITEMS",
+          "items": [
+            {
+              "name": "Egg Pizza",
+              "price_inr": 180,
+              "price_display": "₹180",
+              "dietary": "egg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/eg1.08c128edc75060ca269a.jpg"
+            },
+            {
+              "name": "Egg Sandwitch",
+              "price_inr": 140,
+              "price_display": "₹140",
+              "dietary": "egg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/eg2.bcd20c3d7ef33ec4de52.jpg"
+            },
+            {
+              "name": "Egg Burger",
+              "price_inr": 130,
+              "price_display": "₹130",
+              "dietary": "egg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/eg3.923af733bf6b1d1873c2.jpg"
+            },
+            {
+              "name": "Egg Hot Dog",
+              "price_inr": 140,
+              "price_display": "₹140",
+              "dietary": "egg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/eg4.db3ef5f6d9f3c76a6285.jpg"
+            },
+            {
+              "name": "Egg Frankie",
+              "price_inr": 130,
+              "price_display": "₹130",
+              "dietary": "egg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/eg5.a73ff05f66713131e0a9.jpg"
+            }
+          ]
+        },
+        {
+          "subcategory": "EGG ITEMS",
+          "items": [
+            {
+              "name": "Fried Veg Momos (6)",
+              "price_inr": 150,
+              "price_display": "₹150",
+              "dietary": "veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/Moms.b24104b6c0a172f61a7d.jpg"
+            },
+            {
+              "name": "Fried Chicken Momos (6)",
+              "price_inr": 160,
+              "price_display": "₹160",
+              "dietary": "non-veg",
+              "image_url": "https://snowfield-ae7a2.web.app/static/media/Momo1.40081d1c665377733da2.jpg"
+            }
+          ]
+        }
+      ],
+      "item_count": 7
+    }
+  ],
+  "established_year": 2004,
+  "years_in_business": 22,
+  "niche": "Legacy Neighborhood Pizza Point, Quick Bites & Ice Cream Parlour",
+  "price_for_two": "₹200 – ₹250",
+  "services": [
+    "Dine-in",
+    "Takeaway",
+    "Direct Delivery",
+    "QR Table Ordering"
+  ],
+  "reputation": {
+    "google": {
+      "rating": 4.3,
+      "reviews": "1,420"
+    },
+    "zomato_dining": {
+      "rating": 4.8,
+      "ratings": "166"
+    },
+    "zomato_delivery": {
+      "rating": 4.1,
+      "ratings": "18,200+"
+    },
+    "swiggy": {
+      "rating": 4.2,
+      "ratings": "7,900+"
+    },
+    "combined_ratings": "27,686+",
+    "highlight_rank": "#1 of 26 pizza restaurants in Kurnool (Restaurant Guru)"
+  },
+  "review_themes": {
+    "loved_for": [
+      "Signature pizza taste & Kaju Chicken Pizza",
+      "Affordable direct pricing & ₹599-style family value",
+      "French fries & wide variety (139 items)",
+      "Family-friendly legacy spot since 2004"
+    ],
+    "pain_points_solved_by_upgrade": [
+      "Wait-time frustration → QR table ordering & instant WhatsApp pre-order",
+      "Third-party commission & higher app prices → Direct ordering savings vs delivery apps",
+      "Outdated fragmented site → Fast, searchable 139-item menu with photos & dietary filters"
+    ]
+  }
+}
