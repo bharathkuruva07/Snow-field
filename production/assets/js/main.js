@@ -537,6 +537,9 @@
   function createMenuBrowser(opts) {
     const { menuGrid, searchInput, catChipsEl, dietBtns, countLabel } = opts;
     if (!menuGrid) return null;
+    const categoryTrigger = document.getElementById('menu-category-trigger');
+    const categoryDialog = document.getElementById('menu-category-dialog');
+    const categoryClose = document.getElementById('menu-category-close');
 
     let activeCat = opts.initialCat || 'all';
     let activeDiet = 'all';
@@ -623,16 +626,12 @@
                   <h3>${escapeHtml(item.name)}</h3>
                   <span class="dish-sub">${escapeHtml(item.subcategory)}</span>
                 </div>
-                <span class="diet-mark ${escapeHtml(item.dietary)}" title="${dietLabel}" aria-label="${dietLabel}"></span>
+                <span class="dish-dietary-label"><span class="diet-mark ${escapeHtml(item.dietary)}" aria-hidden="true"></span><span>${dietLabel}</span></span>
               </div>
               ${item.bestseller ? `<span class="dish-badge bestseller">Popular Pick</span>` : ''}
               <div class="dish-footer">
-                <div class="price-block">
-                  <span class="price-now tabular">₹${item.price}</span>
-                </div>
-                <div data-card-action="${escapeHtml(item.id)}">
-                  ${renderActionControl(item)}
-                </div>
+                <span class="dish-price-label">Menu price</span>
+                <span class="price-now tabular">₹${item.price}</span>
               </div>
             </div>
           </article>
@@ -650,14 +649,66 @@
         b.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
       renderItems();
+      if (categoryDialog) {
+        categoryDialog.hidden = true;
+        categoryTrigger?.setAttribute('aria-expanded', 'false');
+        document.body.classList.remove('menu-category-open');
+      }
+      const headerHeight = document.querySelector('.site-header')?.getBoundingClientRect().height || 0;
+      const menuControls = document.querySelector('.menu-controls');
+      const controlsHeight = menuControls && getComputedStyle(menuControls).position === 'sticky'
+        ? menuControls.getBoundingClientRect().height
+        : 0;
+      const menuTop = menuGrid.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo({
+        top: Math.max(0, menuTop - headerHeight - controlsHeight - 8),
+        behavior: 'instant'
+      });
+    });
+
+    const closeCategoryMenu = () => {
+      if (!categoryDialog || categoryDialog.hidden) return;
+      categoryDialog.hidden = true;
+      categoryTrigger?.setAttribute('aria-expanded', 'false');
+      document.body.classList.remove('menu-category-open');
+      categoryTrigger?.focus();
+    };
+
+    categoryTrigger?.addEventListener('click', () => {
+      if (!categoryDialog) return;
+      categoryDialog.hidden = false;
+      categoryTrigger.setAttribute('aria-expanded', 'true');
+      document.body.classList.add('menu-category-open');
+      categoryClose?.focus();
+    });
+    categoryClose?.addEventListener('click', closeCategoryMenu);
+    categoryDialog?.addEventListener('click', (event) => {
+      if (event.target === categoryDialog) closeCategoryMenu();
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') closeCategoryMenu();
     });
 
     syncDietPressed();
+    let dietToastTimer;
+    const dietToast = document.getElementById('diet-filter-toast');
     dietBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
         activeDiet = btn.dataset.dietFilter;
         syncDietPressed();
         renderItems();
+        if (activeDiet === 'veg' && dietToast) {
+          dietToast.textContent = `Pure Veg menu activated · ${countLabel?.textContent || 'Showing vegetarian dishes'}`;
+          dietToast.hidden = false;
+          dietToast.classList.remove('is-visible');
+          void dietToast.offsetWidth;
+          dietToast.classList.add('is-visible');
+          clearTimeout(dietToastTimer);
+          dietToastTimer = window.setTimeout(() => {
+            dietToast.classList.remove('is-visible');
+            dietToast.hidden = true;
+          }, 1500);
+        }
       });
     });
 
@@ -1550,7 +1601,70 @@
     els.forEach((el) => io.observe(el));
   }
 
+  function initIntroVideo() {
+    const overlay = document.getElementById('sf-intro-video-overlay');
+    const video = document.getElementById('sf-intro-video');
+    if (!overlay || !video) return;
+
+    const closeIntro = (animateLogo = true) => {
+      if (overlay.hidden || overlay.classList.contains('is-exiting')) return;
+      video.pause();
+
+      const finish = () => {
+        overlay.hidden = true;
+        document.body.classList.remove('has-intro-video');
+      };
+
+      if (!animateLogo) {
+        finish();
+        return;
+      }
+
+      const headerLogo = [...document.querySelectorAll('.brand-logo img')]
+        .find((image) => getComputedStyle(image).display !== 'none');
+      const flightLogo = document.createElement('img');
+      flightLogo.className = 'intro-logo-flight';
+      flightLogo.src = headerLogo?.src || 'assets/images/brand/logo.png';
+      flightLogo.alt = '';
+      document.body.appendChild(flightLogo);
+      overlay.classList.add('is-exiting');
+
+      if (headerLogo) {
+        const target = headerLogo.getBoundingClientRect();
+        const dx = target.left + target.width / 2 - window.innerWidth / 2;
+        const dy = target.top + target.height / 2 - window.innerHeight / 2;
+        const scale = target.width / 140;
+        flightLogo.animate([
+          { transform: 'translate(-50%, -50%) scale(1)', opacity: 1 },
+          { transform: `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px)) scale(${scale})`, opacity: 1 }
+        ], { duration: 760, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' });
+      }
+
+      window.setTimeout(() => {
+        finish();
+        flightLogo.remove();
+      }, 780);
+    };
+
+    document.body.classList.add('has-intro-video');
+    video.addEventListener('ended', closeIntro, { once: true });
+    video.addEventListener('error', closeIntro, { once: true });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !overlay.hidden) closeIntro();
+    });
+
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      closeIntro(false);
+      return;
+    }
+
+    video.play().catch(() => {
+      video.controls = true;
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
+    initIntroVideo();
     initThemeToggle();
     initDrawers();
     initReveals();

@@ -16,7 +16,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
+<body class="page-menu">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
@@ -34,7 +34,6 @@
         <a href="index.html" class="nav-link">Home</a>
         <a href="menu.html" class="nav-link active">Menu (139)</a>
         <a href="our-story.html" class="nav-link">Since 2004</a>
-        <a href="order.html" class="nav-link">Takeaway</a>
       </nav>
 
       <div class="header-actions">
@@ -42,11 +41,7 @@
           <svg class="theme-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
           <svg class="theme-icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
         </button>
-        <button type="button" class="cart-trigger js-open-cart" aria-label="Open Order Bag">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-          <span class="cart-count-pill js-cart-count tabular is-empty">0</span>
-        </button>
-        <a href="order.html" class="btn btn-primary btn-sm">Takeaway</a>
+        <a href="menu.html" class="btn btn-primary btn-sm menu-header-link">Browse Menu</a>
         <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
@@ -65,12 +60,8 @@
       <a href="index.html">Home</a>
       <a href="menu.html" class="active">Full Menu (139 Items)</a>
       <a href="our-story.html">Our Story — Since 2004</a>
-      <a href="order.html">Takeaway &amp; Table Booking</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Snow+Field+Pizza+Point+U+Con+Plaza+Park+Road+Kurnool" target="_blank" rel="noopener">Visit Us</a>
     </nav>
-    <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px;">
-      <a href="https://www.swiggy.com/restaurants/snow-field-pizza-point-since-2004-kurnool-kurnool-332304" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-block">Order Delivery on Swiggy</a>
-      <a href="https://www.zomato.com/kurnool/snow-field-pizza-point-since-2004-kurnool-locality/order" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Order Delivery on Zomato</a>
-    </div>
   </div>
 
   <main id="main-content">
@@ -78,7 +69,7 @@
       <div class="wrap page-banner-inner">
         <div class="page-banner-copy">
           <h1>Complete Kitchen Menu</h1>
-          <p class="lead">11 kitchen chapters—filter by dietary choice, search dishes, or pre-pack a WhatsApp counter takeaway bag.</p>
+          <p class="lead">Explore all 139 dishes, see current menu prices, search by name, and filter by dietary preference.</p>
         </div>
         <div class="page-banner-side">
           <span class="banner-count-pill tabular">
@@ -100,13 +91,13 @@
           <div class="diet-filters" role="group" aria-label="Dietary and bestseller filters">
             <button type="button" class="filter-chip active" data-diet-filter="all">All</button>
             <button type="button" class="filter-chip" data-diet-filter="bestseller">Bestsellers</button>
-            <button type="button" class="filter-chip" data-diet-filter="veg">Pure Veg</button>
+            <button type="button" class="filter-chip" data-diet-filter="veg"><span class="diet-filter-mark" aria-hidden="true"></span>Pure Veg</button>
             <button type="button" class="filter-chip" data-diet-filter="non-veg">Non-Veg</button>
             <button type="button" class="filter-chip" data-diet-filter="egg">Egg</button>
           </div>
         </div>
 
-        <div class="cat-chips" id="cat-chips" role="group" aria-label="Menu categories"></div>
+        <p class="menu-category-hint">Use the <strong>Items</strong> button at the lower-right to jump to a menu category.</p>
       </div>
     </div>
 
@@ -118,6 +109,23 @@
     </section>
   </main>
 
+  <div class="diet-filter-toast" id="diet-filter-toast" role="status" aria-live="polite" hidden></div>
+
+  <button type="button" class="menu-category-trigger" id="menu-category-trigger" aria-haspopup="dialog" aria-controls="menu-category-dialog" aria-expanded="false">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3h7l3 3v15H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>
+    <span>ITEMS</span>
+  </button>
+  <div class="menu-category-backdrop" id="menu-category-dialog" role="dialog" aria-modal="true" aria-labelledby="menu-category-title" hidden>
+    <div class="menu-category-panel">
+      <div class="menu-category-heading">
+        <div><span class="eyebrow">SNOW FIELD MENU</span><h2 id="menu-category-title">Choose a section</h2></div>
+        <button type="button" class="menu-category-close" id="menu-category-close" aria-label="Close menu categories">×</button>
+      </div>
+      <p class="menu-category-note">Tap a category to see its dishes and prices.</p>
+      <div class="menu-category-scroll cat-chips" id="cat-chips" role="group" aria-label="Menu categories"></div>
+    </div>
+  </div>
+
   <footer class="site-footer">
     <div class="wrap">
       <div class="footer-grid">
@@ -126,14 +134,13 @@
           <p style="color: var(--ink-on-dark-muted); font-size: 0.84rem; max-width: 34ch;">Serving Kurnool since 2004 with handcrafted pizzas, dry-fruit sundaes, thick shakes, and crispy bites.</p>
         </div>
         <div class="footer-col">
-          <h3>Explore &amp; Order</h3>
+          <h3>Explore</h3>
           <div class="footer-links">
             <a href="index.html">Home</a>
             <a href="menu.html">Full 139-Item Menu</a>
             <a href="our-story.html">Since 2004 Story</a>
-            <a href="order.html">Takeaway &amp; Table Booking</a>
-            <a href="https://www.swiggy.com/restaurants/snow-field-pizza-point-since-2004-kurnool-kurnool-332304" target="_blank" rel="noopener noreferrer">Order on Swiggy ↗</a>
-            <a href="https://www.zomato.com/kurnool/snow-field-pizza-point-since-2004-kurnool-locality/order" target="_blank" rel="noopener noreferrer">Order on Zomato ↗</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Snow+Field+Pizza+Point+U+Con+Plaza+Park+Road+Kurnool" target="_blank" rel="noopener">Visit Snow Field</a>
+            <a href="index.html#about-snow-field">About Snow Field</a>
           </div>
         </div>
         <div class="footer-col">
@@ -150,33 +157,15 @@
           <div class="footer-links">
             <a href="tel:+919700880266">+91 97008 80266</a>
             <a href="tel:+918019880266">+91 80198 80266 (Alt)</a>
-            <a href="https://wa.me/919700880266" target="_blank" rel="noopener">WhatsApp Counter Desk</a>
           </div>
         </div>
       </div>
       <div class="footer-bottom">
         <span>© Snow Field Pizza Point · Kurnool (Est. 2004)</span>
-        <span>Park Road · Dine-In, Counter Takeaway, Swiggy &amp; Zomato.</span>
+        <span>Park Road · Kurnool · Open daily 11 AM–10 PM.</span>
       </div>
     </div>
   </footer>
-
-  <div class="cart-backdrop" id="cart-backdrop"></div>
-  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" aria-hidden="true">
-    <div class="cart-drawer-head">
-      <h2 id="cart-drawer-title" style="font-size: 1.15rem;">Your Order Bag</h2>
-      <button type="button" class="mobile-toggle" id="cart-close" aria-label="Close Order Bag" style="display:inline-flex;">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-      </button>
-    </div>
-    <div class="cart-drawer-body" id="cart-drawer-body"></div>
-    <div class="cart-drawer-foot" id="cart-drawer-foot"></div>
-  </aside>
-
-  <div class="mobile-dock">
-    <button type="button" class="btn btn-primary btn-sm js-open-cart"><span>View Bag</span><span class="dock-meta tabular">(<span class="js-cart-count">0</span> · <span class="js-cart-subtotal">₹0</span>)</span></button>
-    <a href="order.html" class="btn btn-outline btn-sm">Takeaway</a>
-  </div>
 
   <script src="assets/js/store.js"></script>
   <script src="assets/js/main.js"></script>
